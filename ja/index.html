@@ -40,7 +40,7 @@
         <li><a href="#studio">制作会社</a></li>
       </ol>
     </nav>
-    <div class="pagelinks"><a href="guide.html">ガイド</a><a href="news.html">お知らせ</a></div>
+    <div class="pagelinks"><a class="get" href="#download">入手</a><a href="guide.html">ガイド</a><a href="news.html">お知らせ</a></div>
     <details class="langs"><summary aria-label="Language: 日本語">日本語</summary><nav aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav></details>
   </div>
 </header>
@@ -64,12 +64,12 @@
         <h1 id="hero-title">つけておけば勝手に戦い、<br><span class="y">着たとおりに姿が変わる。</span></h1>
         <p class="lead">2087年、軌道エレベーターの工事が止まり垂直都市となった巨大な駅。身分チップを消されたまま目覚めたあなたは、都市を管理するAI「ECHO」の記録にないただ一人の人間だ。</p>
         <div class="ctas">
-          <a class="btn" data-appstore data-fallback="App Storeで「Neon Station」を検索">App Storeで入手</a> <a class="btn ghost" href="guide.html">スタートガイド</a> <a class="btn ghost" data-playstore data-fallback="Google Play 配信準備中">Google Playで入手</a>
+          <a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">App Storeで入手</a> <a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">Google Playで入手</a> <a class="btn ghost" href="#download">QRコードでインストール</a>
         </div>
       </div>
       <ul class="facts">
         <li><b>ジャンル</b><span>サイバーパンク・ドット放置RPG。オートバトルと装備収集</span></li>
-        <li><b>プラットフォーム</b><span>iOS App Storeで配信中。AndroidはGoogle Playで正式リリースの審査中</span></li>
+        <li><b>プラットフォーム</b><span>iOS（App Store）、Android（Google Play）。無料、アプリ内課金あり</span></li>
         <li><b>舞台</b><span>10の区域、10のギャング、敵60種</span></li>
         <li><b>収集</b><span>装備11等級、外見594種、シグネチャーセット40種、ペット55種、称号232種</span></li>
         <li><b>言語</b><span>한국어、English、中文(简体)、日本語</span></li>
@@ -443,10 +443,20 @@
       </div>
     </div>
 
-    <div class="callout" id="guide-test">
-      <h3>iPhoneは今すぐ、Androidはもうすぐ</h3>
-      <p>Neon StationはApp Storeで配信中で、iPhone・iPadですぐにダウンロードできる。Android版はGoogle Playでの正式リリースの審査を待っている。リリース情報はお知らせとInstagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>でいち早くお伝えする。初めてなら<a href="guide.html">スタートガイド</a>から読んでみよう。</p>
-      <p style="margin:0;display:flex;flex-wrap:wrap;gap:12px"><a class="btn" data-appstore data-fallback="App Storeで「Neon Station」を検索">App Storeで入手</a><a class="btn ghost" data-playstore data-fallback="Google Play 配信準備中">Google Playで入手</a><a class="btn ghost" href="news.html">お知らせ</a></p>
+    <div class="callout download" id="download">
+      <h3>今すぐ入手</h3>
+      <p>Neon StationはApp StoreとGoogle Playで正式リリースされた。無料でダウンロードしてすぐに始められる。初めてなら<a href="guide.html">スタートガイド</a>から読んでみよう。アップデートとクーポンの情報は<a href="news.html">お知らせ</a>とInstagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>に掲載する。</p>
+      <div class="stores">
+        <div class="store">
+          <a class="qr" href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-appstore-global.png" width="159" height="159" alt="App StoreインストールのQRコード"></a>
+          <div class="store-body"><b>App Store</b><span>iPhone · iPad</span><a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">App Storeで入手</a></div>
+        </div>
+        <div class="store">
+          <a class="qr" href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-googleplay.png" width="159" height="159" alt="Google PlayインストールのQRコード"></a>
+          <div class="store-body"><b>Google Play</b><span>Androidスマホ・タブレット</span><a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">Google Playで入手</a></div>
+        </div>
+      </div>
+      <p class="store-note">パソコンでご覧なら、スマホのカメラでQRコードを読み取ってください。すぐにインストール画面が開きます。</p>
     </div>
   </div>
 </section>
@@ -516,11 +526,11 @@
 <section class="stop" id="making" aria-labelledby="making-title">
   <div class="wrap">
     <div class="stop-head"><span class="roundel" aria-hidden="true">7</span><span class="station">7番駅</span><h2 id="making-title">制作記。一人とAIのゲームスタジオ</h2></div>
-    <p class="lead">企画、開発、アーティスト、サウンド担当、運営がすべて一人。データ分析コンサルタントがAIを同僚として、アイデアから二つのストアでのリリース準備まで歩んできた過程をそのまままとめた。</p>
+    <p class="lead">企画、開発、アーティスト、サウンド担当、運営がすべて一人。データ分析コンサルタントがAIを同僚として、アイデアから二つのストアでの正式リリースまで歩んできた過程をそのまままとめた。</p>
 
     <div class="two" style="margin-top:48px">
       <div>
-        <h3>12日間の記録</h3>
+        <h3>14日間の記録</h3>
         <ol class="days">
           <li><time datetime="2026-11-16">11月16日</time><h3>方向を決める</h3><p>ペット育成のWebプロトタイプで感触を確かめたあと、サイバーパンク放置RPGへと方向を広げた。ゲーム企画書、開発環境、デザインシステム、画面モックアップ6枚を1日で作った。</p></li>
           <li><time datetime="2026-11-17">11月17日</time><h3>骨組みとドットの工程</h3><p>通貨と特殊依頼、商人の構造を組み、45日間のバランスシミュレーションを回した。装備の外見を大量に作る自動工程を立ち上げた。</p></li>
@@ -534,6 +544,7 @@
           <li><time datetime="2026-11-25">11月25日</time><h3>1.1.2と案内書</h3><p>アイテムレベル、上位外見330種（絵330枚完成）、鎮圧列車の貢献度報酬を入れた1.1.2を準備し、初めて来たランナーのためのスタートガイドとお知らせ掲示板を開いた。</p></li>
           <li><time datetime="2026-11-26">11月26日</time><h3>1.1.3、深くなった都市</h3><p>鎮圧列車を10段階に増やし、スキルツリーにインプラント・ペット系統を加えた。ペット55種、セット40種、実績100種を入れ、通貨の変動をサーバーで確認する仕組みを作った。</p></li>
           <li><time datetime="2026-11-27">11月27日</time><h3>4つ目の言語、2つ目のストア</h3><p>Google Playの組織アカウントへの切り替えを終え、正式リリースの審査を申請した。1.1.4ではゲストバックアップと復旧コード、クラッシュ収集、日本語版を入れ、紹介サイトも英語・日本語・中国語で公開した。</p></li>
+          <li><time datetime="2026-11-29">11月29日</time><h3>二つのストアで正式リリース</h3><p>Google Playでの正式リリースで、iPhoneでもAndroidでも入手できるようになった。1.1.4が両ストアに配信され、紹介サイトにインストールリンクとQRコードを掲載した。</p></li>
         </ol>
       </div>
       <div>
@@ -568,7 +579,7 @@
       <li class="done"><b>プリプロダクション</b><span>開発環境、デザインシステム、モックアップ</span></li>
       <li class="done"><b>プロダクション</b><span>機能、ドットアセット、サーバー、サウンド</span></li>
       <li class="done"><b>テスト・QA</b><span>内部テストとテスターの意見の反映</span></li>
-      <li class="now"><b>リリース・ライブ</b><span>いまここ。iOSでリリース、Google Play審査中、アップデートとお知らせの運営</span></li>
+      <li class="now"><b>リリース・ライブ</b><span>いまここ。iOS・Androidで正式リリース、アップデートとお知らせの運営</span></li>
     </ol>
 
     <h3 class="subhead">ドット絵1枚がゲームに入るまで</h3>

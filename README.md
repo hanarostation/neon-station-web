@@ -43,11 +43,13 @@
 
 공지에 처음 쓰는 글자(특히 한자 · 가나)가 들어가면 그 글자만 기본 글꼴로 보일 수 있습니다. 폰트 서브셋을 다시 만들면 됩니다(`_작업파일/i18n-tools/fonts.py`).
 
-## 스토어 링크
+## 스토어 링크 · QR 코드
 
-`assets/js/news-data.js`의 `NS_SITE`에 주소를 넣으면 모든 언어의 다운로드 버튼이 연결됩니다.
-- `appStoreUrl`: App Store 주소. 비워 두면 「App Store에서 「Neon Station」 검색」 안내가 보입니다.
-- `playStoreUrl`: Google Play 정식 출시 후 `https://play.google.com/store/apps/details?id=com.datastation.neonstation`. 비워 두면 「Google Play 출시 준비 중」이 보입니다.
+- App Store: https://apps.apple.com/kr/app/neon-station/id6838200756 (영 · 일 · 중 페이지는 `/kr/`를 뺀 주소로 열려 방문자 나라의 스토어로 연결)
+- Google Play: https://play.google.com/store/apps/details?id=com.datastation.neonstation
+- 주소는 HTML 버튼에 직접 들어 있고, `assets/js/news-data.js`의 `NS_SITE.appStoreUrl` · `playStoreUrl`에도 같은 값이 있습니다.
+- 설치 버튼: 상단 [설치] 메뉴, 첫 화면 히어로, 첫 화면 「지금 받기」(`index.html#download`), 시작 가이드 「설치하기」.
+- QR 코드: `assets/img/qr/qr-appstore.png`(한국 App Store), `qr-appstore-global.png`(영 · 일 · 중 페이지), `qr-googleplay.png`. 주소가 바뀌면 QR도 다시 만들어야 합니다.
 
 ## 번역 다시 만들기
 
@@ -77,3 +79,4 @@ GitHub Pages 안내: https://docs.github.com/ko/pages/getting-started-with-githu
 - 2026-11-25: 시작 가이드 · 공지 추가, iOS 출시 반영.
 - 2026-11-26: 1.1.3 반영 — 진압열차 10단계, 스킬트리 여섯 계열, 펫 55종, 세트 40종, 칭호 232종, 외형 594종.
 - 2026-11-27: 영어 · 일본어 · 중국어 사이트(`/en/` `/ja/` `/zh/`)와 언어 메뉴, 네 언어 공지. 1.1.4 반영 — 게스트 백업 · 복구 코드, 방어 계산, 일본어 앱, Google Play 정식 출시 심사(테스터 모집 종료), 개인정보처리방침 변경 공지(12월 4일 시행).
+- 2026-11-29: 정식 출시 반영 — App Store · Google Play 설치 링크와 QR 코드(첫 화면 「지금 받기」, 시작 가이드, 상단 [설치]), 공지 「Google Play 정식 출시」(네 언어), 1.1.2~1.1.4 공지 「적용됨」, 제작기 11/29.

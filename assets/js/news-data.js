@@ -18,22 +18,121 @@
  * When the status changes (for example, store review passed), change only status to 'live'.
  */
 window.NS_SITE = {
-  // Put the App Store address here when it is set (example: 'https://apps.apple.com/kr/app/neon-station/id0000000000').
-  // When empty, the button shows the 「data-fallback」 text.
-  appStoreUrl: '',
-  // Put the Google Play address here when the production release is live:
-  // 'https://play.google.com/store/apps/details?id=com.datastation.neonstation'
-  playStoreUrl: '',
+  // Store pages. Download buttons on every page use these (foreign pages drop the /kr/ part of the App Store address).
+  // The QR images in assets/img/qr/ point to the same addresses: make new ones if an address changes.
+  appStoreUrl: 'https://apps.apple.com/kr/app/neon-station/id6838200756',
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation',
   testerUrl: 'https://ig.me/m/_neon_station',
   instagramUrl: 'https://www.instagram.com/_neon_station/',
 };
 
 window.NS_NEWS = [
   {
+    id: '2026-11-29-launch',
+    date: '2026-11-29',
+    type: 'notice',
+    status: 'live',
+    version: '1.1.4',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: 'Google Play 정식 출시 — 이제 아이폰과 안드로이드 모두에서',
+      summary: 'Neon Station이 Google Play에 정식 출시되었습니다. 이제 App Store와 Google Play 두 곳에서 무료로 받을 수 있습니다.',
+      sections: [
+        {
+          title: '설치',
+          items: [
+            '안드로이드: Google Play에서 「Neon Station」을 검색하거나 아래 [Google Play에서 받기]를 누르세요.',
+            '아이폰 · 아이패드: App Store에서 「Neon Station」을 검색하거나 아래 [App Store에서 받기]를 누르세요.',
+            '컴퓨터로 보고 있다면 첫 화면 「지금 받기」의 QR 코드를 휴대폰 카메라로 비추면 설치 화면이 열립니다.',
+          ],
+        },
+        {
+          title: '안내',
+          items: [
+            '두 스토어 모두 1.1.4 버전입니다(게스트 백업 · 복구 코드, 일본어 포함).',
+            '비공개 테스트에 참여하셨던 분은 같은 앱으로 정식 버전 업데이트를 받습니다. 테스트에 함께해 주셔서 감사합니다.',
+            '기기를 바꿀 예정이라면 프로필 › 계정 연동에서 계정을 연결하거나 복구 코드를 만들어 두세요.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: 'Out now on Google Play — on iPhone and Android',
+      summary: 'Neon Station is out on Google Play. You can now get it free on both the App Store and Google Play.',
+      sections: [
+        {
+          title: 'Install',
+          items: [
+            'Android: search 「Neon Station」 on Google Play or tap [Get it on Google Play] below.',
+            'iPhone and iPad: search 「Neon Station」 on the App Store or tap [Get it on the App Store] below.',
+            'On a computer? Point your phone camera at the QR codes under 「Get the game」 on the home page to open the store page.',
+          ],
+        },
+        {
+          title: 'Good to know',
+          items: [
+            'Both stores have version 1.1.4 (guest backup, recovery codes and Japanese included).',
+            'If you joined the closed test, the same app updates to the full release. Thank you for testing with us.',
+            'If you plan to change devices, link an account or make a recovery code in Profile › Account Link.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: 'Google Playで正式リリース — iPhoneでもAndroidでも',
+      summary: 'Neon StationがGoogle Playで正式リリースされました。App StoreとGoogle Playの両方で無料でダウンロードできます。',
+      sections: [
+        {
+          title: 'インストール',
+          items: [
+            'Android：Google Playで「Neon Station」を検索するか、下の［Google Playで入手］を押してください。',
+            'iPhone・iPad：App Storeで「Neon Station」を検索するか、下の［App Storeで入手］を押してください。',
+            'パソコンでご覧の場合は、トップページ「今すぐ入手」のQRコードをスマホのカメラで読み取るとインストール画面が開きます。',
+          ],
+        },
+        {
+          title: 'ご案内',
+          items: [
+            '両ストアともバージョン1.1.4です（ゲストバックアップ・復旧コード、日本語を含む）。',
+            'クローズドテストに参加された方は、同じアプリのまま正式版にアップデートされます。テストへのご協力ありがとうございました。',
+            '端末を変える予定がある場合は、プロフィール › アカウント連携でアカウントをつなぐか、復旧コードを作成しておいてください。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: 'Google Play 正式上线 — iPhone 与 Android 都能玩',
+      summary: 'Neon Station 已在 Google Play 正式上线。现在可以在 App Store 和 Google Play 免费下载。',
+      sections: [
+        {
+          title: '安装',
+          items: [
+            'Android：在 Google Play 搜索「Neon Station」，或点击下方［在 Google Play 下载］。',
+            'iPhone · iPad：在 App Store 搜索「Neon Station」，或点击下方［在 App Store 下载］。',
+            '如果正在用电脑浏览，用手机相机扫描首页「立即下载」中的二维码即可打开安装页面。',
+          ],
+        },
+        {
+          title: '说明',
+          items: [
+            '两家商店均为 1.1.4 版本（包含游客备份 · 恢复码与日语）。',
+            '参加过封闭测试的玩家，会在同一个应用中更新为正式版。感谢各位参与测试。',
+            '若计划更换设备，请在 资料 › 账号绑定 中绑定账号或生成恢复码。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'guide.html', label: { ko: '시작 가이드', en: 'Starter guide', ja: 'スタートガイド', zh: '入门指南' } },
+    ],
+  },
+  {
     id: '2026-11-27-v1-1-4',
     date: '2026-11-27',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.1.4',
     platforms: ['Android', 'iOS'],
     ko: {
@@ -278,7 +377,7 @@ window.NS_NEWS = [
     id: '2026-11-26-v1-1-3',
     date: '2026-11-26',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.1.3',
     platforms: ['Android', 'iOS'],
     ko: {
@@ -495,7 +594,7 @@ window.NS_NEWS = [
     id: '2026-11-25-v1-1-2',
     date: '2026-11-25',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.1.2',
     platforms: ['Android', 'iOS'],
     ko: {

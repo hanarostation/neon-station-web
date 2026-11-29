@@ -40,7 +40,7 @@
         <li><a href="#studio">制作方</a></li>
       </ol>
     </nav>
-    <div class="pagelinks"><a href="guide.html">指南</a><a href="news.html">公告</a></div>
+    <div class="pagelinks"><a class="get" href="#download">下载</a><a href="guide.html">指南</a><a href="news.html">公告</a></div>
     <details class="langs"><summary aria-label="Language: 中文">中文</summary><nav aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="./" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav></details>
   </div>
 </header>
@@ -64,12 +64,12 @@
         <h1 id="hero-title">开着就会自动战斗，<br><span class="y">穿什么就是什么样子。</span></h1>
         <p class="lead">2087 年，轨道电梯工程停摆后变成垂直城市的巨大车站。身份芯片被抹除后醒来的你，是管理这座城市的 AI ECHO 记录中唯一不存在的人。</p>
         <div class="ctas">
-          <a class="btn" data-appstore data-fallback="在 App Store 搜索「Neon Station」">在 App Store 下载</a> <a class="btn ghost" href="guide.html">入门指南</a> <a class="btn ghost" data-playstore data-fallback="Google Play 即将上线">在 Google Play 下载</a>
+          <a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">在 App Store 下载</a> <a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">在 Google Play 下载</a> <a class="btn ghost" href="#download">扫码安装</a>
         </div>
       </div>
       <ul class="facts">
         <li><b>类型</b><span>赛博朋克像素放置 RPG。自动战斗与装备收集</span></li>
-        <li><b>平台</b><span>iOS App Store 已上线。Android 正在接受 Google Play 正式上线审核</span></li>
+        <li><b>平台</b><span>iOS（App Store）、Android（Google Play）。免费，含应用内购买</span></li>
         <li><b>舞台</b><span>10 个区域、10 个帮派、60 种敌人</span></li>
         <li><b>收集</b><span>装备 11 个等级、外观 594 种、签名套装 40 种、宠物 55 种、称号 232 种</span></li>
         <li><b>语言</b><span>한국어、English、中文(简体)、日本語</span></li>
@@ -443,10 +443,20 @@
       </div>
     </div>
 
-    <div class="callout" id="guide-test">
-      <h3>iPhone 现已上线，Android 即将推出</h3>
-      <p>Neon Station 已在 App Store 上线，iPhone · iPad 可直接下载。Android 版正在等待 Google Play 正式上线审核。上线消息会第一时间发布在公告和 Instagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>。第一次来的话，先读读<a href="guide.html">入门指南</a>吧。</p>
-      <p style="margin:0;display:flex;flex-wrap:wrap;gap:12px"><a class="btn" data-appstore data-fallback="在 App Store 搜索「Neon Station」">在 App Store 下载</a><a class="btn ghost" data-playstore data-fallback="Google Play 即将上线">在 Google Play 下载</a><a class="btn ghost" href="news.html">公告</a></p>
+    <div class="callout download" id="download">
+      <h3>立即下载</h3>
+      <p>Neon Station 已在 App Store 与 Google Play 正式上线，免费下载即可开始。第一次来的话，先读读<a href="guide.html">入门指南</a>吧。更新与兑换码消息会发布在<a href="news.html">公告</a>和 Instagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>。</p>
+      <div class="stores">
+        <div class="store">
+          <a class="qr" href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-appstore-global.png" width="159" height="159" alt="App Store 安装二维码"></a>
+          <div class="store-body"><b>App Store</b><span>iPhone · iPad</span><a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">在 App Store 下载</a></div>
+        </div>
+        <div class="store">
+          <a class="qr" href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-googleplay.png" width="159" height="159" alt="Google Play 安装二维码"></a>
+          <div class="store-body"><b>Google Play</b><span>Android 手机 · 平板</span><a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">在 Google Play 下载</a></div>
+        </div>
+      </div>
+      <p class="store-note">如果正在用电脑浏览，用手机相机扫描二维码，即可直接打开安装页面。</p>
     </div>
   </div>
 </section>
@@ -516,11 +526,11 @@
 <section class="stop" id="making" aria-labelledby="making-title">
   <div class="wrap">
     <div class="stop-head"><span class="roundel" aria-hidden="true">7</span><span class="station">7 号站</span><h2 id="making-title">制作记。一个人与 AI 的游戏工作室</h2></div>
-    <p class="lead">策划、开发、美术、音效、运营全是同一个人。这里如实记录了一位数据分析顾问以 AI 为同事，从一个想法走到两大商店上线准备的过程。</p>
+    <p class="lead">策划、开发、美术、音效、运营全是同一个人。这里如实记录了一位数据分析顾问以 AI 为同事，从一个想法走到两大商店正式上线的过程。</p>
 
     <div class="two" style="margin-top:48px">
       <div>
-        <h3>十二天的记录</h3>
+        <h3>十四天的记录</h3>
         <ol class="days">
           <li><time datetime="2026-11-16">11月16日</time><h3>确定方向</h3><p>先用宠物养成网页原型试了手感，再把方向扩展为赛博朋克放置 RPG。游戏策划书、开发环境、设计系统和 6 张界面草图在一天内完成。</p></li>
           <li><time datetime="2026-11-17">11月17日</time><h3>骨架与像素流程</h3><p>设计了货币、特殊委托与商人结构，跑了 45 天的平衡模拟，并建立了批量制作装备外观的自动流程。</p></li>
@@ -534,6 +544,7 @@
           <li><time datetime="2026-11-25">11月25日</time><h3>1.1.2 与指南</h3><p>准备了包含物品等级、330 种高阶外观（330 张图全部完成）与镇压列车贡献度奖励的 1.1.2，并为新跑者开设了入门指南与公告板。</p></li>
           <li><time datetime="2026-11-26">11月26日</time><h3>1.1.3，更深的城市</h3><p>把镇压列车扩展到 10 个阶段，并在技能树中加入植入体 · 宠物分支。加入 55 种宠物、40 种套装、100 项成就，并建立了在服务器核对货币变动的机制。</p></li>
           <li><time datetime="2026-11-27">11月27日</time><h3>第四种语言，第二家商店</h3><p>完成 Google Play 组织账号的切换并提交了正式上线审核。1.1.4 加入游客备份与恢复码、崩溃收集和日文版，介绍网站也推出了英文 · 日文 · 中文版。</p></li>
+          <li><time datetime="2026-11-29">11月29日</time><h3>两家商店，正式上线</h3><p>随着 Google Play 正式上线，iPhone 和 Android 都能下载了。1.1.4 已在两家商店发布，介绍网站也加上了安装链接和二维码。</p></li>
         </ol>
       </div>
       <div>
@@ -568,7 +579,7 @@
       <li class="done"><b>前期制作</b><span>开发环境、设计系统、界面草图</span></li>
       <li class="done"><b>制作</b><span>功能、像素资源、服务器、声音</span></li>
       <li class="done"><b>测试 · QA</b><span>内部测试与测试员意见反馈</span></li>
-      <li class="now"><b>上线 · 运营</b><span>就在这里。iOS 已上线、Google Play 审核中、更新与公告运营</span></li>
+      <li class="now"><b>上线 · 运营</b><span>就在这里。iOS · Android 正式上线，更新与公告运营</span></li>
     </ol>
 
     <h3 class="subhead">一张像素图进入游戏的过程</h3>

@@ -10,6 +10,7 @@
   const ext = (href) => /^https?:/.test(href);
   // Links in notices are written for the Korean root pages. Fix them for /en/ /ja/ /zh/ pages.
   const fixHref = (href) => {
+    if (FOREIGN && href.includes('apps.apple.com/kr/')) return href.replace('apps.apple.com/kr/', 'apps.apple.com/');
     if (!FOREIGN || ext(href) || href.startsWith('#')) return href;
     if (href === 'privacy/') return '../privacy/en/';
     if (/^(privacy|terms|support|delete-account)\//.test(href)) return '../' + href;
@@ -28,7 +29,8 @@
     if (url) { el.href = url; el.target = '_blank'; el.rel = 'noopener'; }
     else { el.removeAttribute('href'); el.setAttribute('aria-disabled', 'true'); el.classList.add('no-link'); if (el.dataset.fallback) el.textContent = el.dataset.fallback; }
   });
-  store('[data-appstore]', SITE.appStoreUrl);
+  // Foreign pages open the App Store page of the visitor's own country.
+  store('[data-appstore]', FOREIGN && SITE.appStoreUrl ? SITE.appStoreUrl.replace('apps.apple.com/kr/', 'apps.apple.com/') : SITE.appStoreUrl);
   store('[data-playstore]', SITE.playStoreUrl);
   if (FOREIGN) document.querySelectorAll('[data-only-foreign]').forEach((el) => { el.hidden = false; });
 

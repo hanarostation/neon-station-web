@@ -40,7 +40,7 @@
         <li><a href="#studio">Studio</a></li>
       </ol>
     </nav>
-    <div class="pagelinks"><a href="guide.html">Guide</a><a href="news.html">News</a></div>
+    <div class="pagelinks"><a class="get" href="#download">Install</a><a href="guide.html">Guide</a><a href="news.html">News</a></div>
     <details class="langs"><summary aria-label="Language: English">English</summary><nav aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav></details>
   </div>
 </header>
@@ -64,12 +64,12 @@
         <h1 id="hero-title">Leave it on and it fights for you.<br><span class="y">What you wear is how you look.</span></h1>
         <p class="lead">2087. A giant station that became a vertical city when work on the orbital elevator stopped. You wake up with your ID chip wiped, the one person missing from the records of ECHO, the AI that runs the city.</p>
         <div class="ctas">
-          <a class="btn" data-appstore data-fallback="Search 「Neon Station」 on the App Store">Get it on the App Store</a> <a class="btn ghost" href="guide.html">Starter guide</a> <a class="btn ghost" data-playstore data-fallback="Google Play coming soon">Get it on Google Play</a>
+          <a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">Get it on the App Store</a> <a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">Get it on Google Play</a> <a class="btn ghost" href="#download">Install with a QR code</a>
         </div>
       </div>
       <ul class="facts">
         <li><b>Genre</b><span>Cyberpunk pixel idle RPG. Auto battle and gear collecting</span></li>
-        <li><b>Platforms</b><span>Out on the iOS App Store. Android is in Google Play review for full release</span></li>
+        <li><b>Platforms</b><span>iOS (App Store), Android (Google Play). Free, with in-app purchases</span></li>
         <li><b>Setting</b><span>10 districts, 10 gangs, 60 enemy types</span></li>
         <li><b>Collect</b><span>11 gear grades, 594 looks, 40 Signature Sets, 55 pets, 232 titles</span></li>
         <li><b>Languages</b><span>한국어, English, 中文(简体), 日本語</span></li>
@@ -443,10 +443,20 @@
       </div>
     </div>
 
-    <div class="callout" id="guide-test">
-      <h3>On iPhone now, Android soon</h3>
-      <p>Neon Station is out on the App Store, ready to download on iPhone and iPad. The Android version is waiting for Google Play review for the full release. We post release news first in our notices and on Instagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>. New here? Start with the <a href="guide.html">starter guide</a>.</p>
-      <p style="margin:0;display:flex;flex-wrap:wrap;gap:12px"><a class="btn" data-appstore data-fallback="Search 「Neon Station」 on the App Store">Get it on the App Store</a><a class="btn ghost" data-playstore data-fallback="Google Play coming soon">Get it on Google Play</a><a class="btn ghost" href="news.html">News</a></p>
+    <div class="callout download" id="download">
+      <h3>Get the game</h3>
+      <p>Neon Station is out on the App Store and Google Play. Get it free and start right away. New here? Start with the <a href="guide.html">starter guide</a>. Update and coupon news goes up in our <a href="news.html">news</a> and on Instagram <a href="https://www.instagram.com/_neon_station/" target="_blank" rel="noopener">@_neon_station</a>.</p>
+      <div class="stores">
+        <div class="store">
+          <a class="qr" href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-appstore-global.png" width="159" height="159" alt="QR code to install from the App Store"></a>
+          <div class="store-body"><b>App Store</b><span>iPhone · iPad</span><a class="btn" data-appstore href="https://apps.apple.com/app/neon-station/id6838200756" target="_blank" rel="noopener">Get it on the App Store</a></div>
+        </div>
+        <div class="store">
+          <a class="qr" href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener"><img class="px" src="../assets/img/qr/qr-googleplay.png" width="159" height="159" alt="QR code to install from Google Play"></a>
+          <div class="store-body"><b>Google Play</b><span>Android phones and tablets</span><a class="btn" data-playstore href="https://play.google.com/store/apps/details?id=com.datastation.neonstation" target="_blank" rel="noopener">Get it on Google Play</a></div>
+        </div>
+      </div>
+      <p class="store-note">On a computer? Point your phone camera at a QR code to open the install page.</p>
     </div>
   </div>
 </section>
@@ -516,11 +526,11 @@
 <section class="stop" id="making" aria-labelledby="making-title">
   <div class="wrap">
     <div class="stop-head"><span class="roundel" aria-hidden="true">7</span><span class="station">Station 7</span><h2 id="making-title">Making of. A game studio of one person and AI</h2></div>
-    <p class="lead">Planner, developer, artist, sound designer and operator are all one person. This is a plain record of how a data analytics consultant, working with AI as a teammate, went from an idea to getting ready for two stores.</p>
+    <p class="lead">Planner, developer, artist, sound designer and operator are all one person. This is a plain record of how a data analytics consultant, working with AI as a teammate, went from an idea to a launch on two stores.</p>
 
     <div class="two" style="margin-top:48px">
       <div>
-        <h3>Twelve days of records</h3>
+        <h3>Fourteen days of records</h3>
         <ol class="days">
           <li><time datetime="2026-11-16">Nov 16</time><h3>Setting the direction</h3><p>After testing the feel with a pet-raising web prototype, I widened the direction to a cyberpunk idle RPG. The game design doc, dev setup, design system and six screen mockups were all made in one day.</p></li>
           <li><time datetime="2026-11-17">Nov 17</time><h3>The skeleton and the pixel pipeline</h3><p>Laid out currencies, Special Jobs and the merchant structure, and ran a 45-day balance simulation. Built an automated pipeline for making gear looks in bulk.</p></li>
@@ -534,6 +544,7 @@
           <li><time datetime="2026-11-25">Nov 25</time><h3>1.1.2 and a guidebook</h3><p>Prepared 1.1.2 with item levels, 330 upper looks (all 330 drawn) and Riot Train contribution rewards, and opened the starter guide and news board for new runners.</p></li>
           <li><time datetime="2026-11-26">Nov 26</time><h3>1.1.3, a deeper city</h3><p>Extended the Riot Train to 10 stages and added Implant and Pet branches to the Skill Tree. Added 55 pets, 40 sets and 100 achievements, and built a server check on currency changes.</p></li>
           <li><time datetime="2026-11-27">Nov 27</time><h3>A fourth language, a second store</h3><p>Finished moving to a Google Play organization account and submitted for full release review. Version 1.1.4 adds guest backup and recovery codes, crash reporting and Japanese, and the official site now opens in English, Japanese and Chinese too.</p></li>
+          <li><time datetime="2026-11-29">Nov 29</time><h3>Two stores, full launch</h3><p>With the Google Play release, the game is now on both iPhone and Android. Version 1.1.4 went out on both stores, and the official site got install links and QR codes.</p></li>
         </ol>
       </div>
       <div>
@@ -568,7 +579,7 @@
       <li class="done"><b>Pre-production</b><span>Dev setup, design system, mockups</span></li>
       <li class="done"><b>Production</b><span>Features, pixel assets, server, sound</span></li>
       <li class="done"><b>Testing and QA</b><span>Internal tests and tester feedback</span></li>
-      <li class="now"><b>Launch and live</b><span>We are here. Out on iOS, in Google Play review, running updates and news</span></li>
+      <li class="now"><b>Launch and live</b><span>We are here. Out on iOS and Android, running updates and news</span></li>
     </ol>
 
     <h3 class="subhead">How one pixel sprite gets into the game</h3>
