@@ -28,6 +28,159 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-11-29-v1-1-5',
+    date: '2026-11-29',
+    type: 'update',
+    status: 'pending',
+    version: '1.1.5',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.1.5 업데이트 안내 — 시그니처 세트 70종, 프리셋 도색 보기, 특수 의뢰 난이도',
+      summary: '시그니처 세트 30종(41~70)이 더해져 세트가 70종이 됩니다. 파레트 빌더 프리셋에서 부위별 도색을 바로 볼 수 있고, 특수 의뢰 난이도가 레벨 구간별로 바뀝니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '시그니처 세트 30종(41~70)이 새로 추가됐습니다. 세트마다 프레임 · 프로필 · 오라 · 칭호가 있고, 세트 45 · 55 · 65종 발견 칭호도 생겼습니다.',
+            '새 세트는 아이템 Lv26 이상의 상위 외형으로 맞춥니다. 세트끼리 겹치는 외형은 없습니다.',
+            '파레트 빌더 프리셋 아래에 머리 · 몸통 · 하의 · 신발 · 무기 5칸으로 어떤 도색이 들어 있는지 보입니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '특수 의뢰: 요구 전투력이 레벨 구간마다 다르게 오릅니다. Lv60까지는 이전보다 높아 초반부터 전투력을 키워야 하고, Lv66 무렵부터는 이전보다 낮아 높은 레벨에서도 꾸준히 오를 수 있습니다. 보상은 그대로입니다.',
+            '이미 의뢰 Lv10~30 근처라면 다음 레벨이 한동안 막힐 수 있습니다. 그동안은 클리어한 레벨을 [소탕]해 보상을 받으세요.',
+            '세트 힌트 조각은 이제 플레이 기록(스테이지 · 보스 · 의뢰 · 상인 · 피트)으로만 열립니다. 명성으로 힌트를 사는 기능은 없어졌고, 이미 산 힌트는 그대로 남습니다.',
+          ],
+        },
+        {
+          title: '고친 것',
+          items: [
+            '리퍼메딕 레벨 조건의 힌트(「시제 프레임」 · 「플레이그 정화반」)가 레벨을 달성해도 열리지 않던 문제를 고쳤습니다.',
+            'Google 계정 연동이 실패하면 「로그인 창을 열지 못했습니다」 한 문구만 나오던 것을, 원인 번호와 함께 알려 드리도록 바꿨습니다. 오류가 계속되면 화면에 나온 번호를 고객 지원으로 보내 주세요.',
+          ],
+        },
+        {
+          title: '운영',
+          items: [
+            '업데이트 때 채팅에 자동으로 올라가던 공지를 없앴습니다. 업데이트 소식은 운영자가 직접 올립니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.1.5 update — 70 Signature Sets, preset paint view, Special Job difficulty',
+      summary: '30 new Signature Sets (41–70) bring the total to 70. Palette Builder presets now show the paint in each slot, and Special Job difficulty changes by level range.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            '30 new Signature Sets (41–70) have been added. Each set has a frame · profile · aura · title, and there are new titles for discovering 45 · 55 · 65 sets.',
+            'The new sets use upper looks (item Lv26 and above). No look is shared between sets.',
+            'Palette Builder presets now show which paint is in each of the 5 slots below them: head · body · legs · feet · weapon.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Special Jobs: required combat power now rises differently by level range. Up to Lv60 it is higher than before, so you need to build power early; from around Lv66 it is lower than before, so you can keep climbing at high levels. Rewards are unchanged.',
+            'If your jobs are already around Lv10–30, the next level may be blocked for a while. Meanwhile, use [Sweep] on cleared levels to collect rewards.',
+            'Set hint fragments now unlock only through play records (stages · bosses · jobs · merchants · Pit). Buying hints with Fame has been removed; hints you already bought stay.',
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            'Fixed hints with a Ripper Medic level condition (「Prototype Frame」 · 「Plague Purifiers」) not unlocking after reaching the level.',
+            'When Google account linking fails, the message used to say only 「Couldn\'t open the sign-in window」. It now shows the cause code too. If the error continues, send the code on screen to support.',
+          ],
+        },
+        {
+          title: 'Operations',
+          items: [
+            'The notice that was posted to chat automatically on each update has been removed. Update news is now posted by the operator.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.1.5 アップデートのお知らせ — シグネチャーセット70種、プリセットの塗装表示、特殊依頼の難易度',
+      summary: 'シグネチャーセット30種（41〜70）が加わり、セットは70種になります。パレットビルダーのプリセットで部位ごとの塗装をすぐ確認でき、特殊依頼の難易度がレベル帯ごとに変わります。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            'シグネチャーセット30種（41〜70）が新しく追加されました。セットごとにフレーム・プロフィール・オーラ・称号があり、セット45・55・65種発見の称号も増えました。',
+            '新しいセットはアイテムLv26以上の上位外見でそろえます。セット同士で重なる外見はありません。',
+            'パレットビルダーのプリセットの下に、頭・胴・下・靴・武器の5マスでどの塗装が入っているか表示されます。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '特殊依頼：要求戦闘力がレベル帯ごとに異なる幅で上がります。Lv60までは以前より高く、序盤から戦闘力を育てる必要があります。Lv66あたりからは以前より低く、高レベルでも着実に上がれます。報酬は変わりません。',
+            'すでに依頼がLv10〜30あたりの場合、次のレベルがしばらく越えられないことがあります。そのあいだはクリア済みのレベルを［掃討］して報酬を受け取ってください。',
+            'セットのヒント断片はプレイ記録（ステージ・ボス・依頼・商人・ピット）でのみ開くようになりました。名声でヒントを買う機能はなくなり、すでに買ったヒントはそのまま残ります。',
+          ],
+        },
+        {
+          title: '修正',
+          items: [
+            'リッパーメディックのレベル条件のヒント（「試作フレーム」・「プレイグ浄化班」）がレベルを達成しても開かない問題を修正しました。',
+            'Googleアカウント連携に失敗したとき「ログイン画面を開けませんでした」の一文だけが出ていたのを、原因の番号もあわせて表示するようにしました。エラーが続く場合は、画面に出た番号をサポートへお送りください。',
+          ],
+        },
+        {
+          title: '運営',
+          items: [
+            'アップデートのたびにチャットへ自動で投稿されていたお知らせをなくしました。アップデート情報は運営が直接お知らせします。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.1.5 更新公告 — 签名套装 70 种、预设涂装一览、特殊委托难度',
+      summary: '新增 30 种签名套装（41~70），套装共 70 种。调色板工坊的预设可直接查看各部位涂装，特殊委托难度按等级区间调整。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '新增了 30 种签名套装（41~70）。每个套装都有边框 · 头像 · 光环 · 称号，并新增了发现 45 · 55 · 65 种套装的称号。',
+            '新套装需用物品 Lv26 以上的高阶外观凑齐。不同套装之间没有重复的外观。',
+            '调色板工坊的预设下方会以头部 · 身体 · 下装 · 鞋子 · 武器 5 格显示放入了哪些涂装。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '特殊委托：要求战斗力按等级区间以不同幅度提高。Lv60 之前比以前更高，需要尽早提升战斗力；约 Lv66 起比以前更低，高等级也能持续提升。奖励不变。',
+            '如果委托已在 Lv10~30 附近，下一级可能会暂时过不去。这段时间请对已通关的等级使用［扫荡］领取奖励。',
+            '套装提示碎片现在只能通过游戏记录（关卡 · 首领 · 委托 · 商人 · 斗场）解锁。用名声购买提示的功能已移除，已购买的提示会保留。',
+          ],
+        },
+        {
+          title: '修复',
+          items: [
+            '修复了义体医生等级条件的提示（「试制框架」 · 「瘟疫净化组」）达到等级后仍未解锁的问题。',
+            'Google 账号绑定失败时，以前只显示「无法打开登录窗口」一句话，现在会一并显示原因编号。若错误持续，请把画面上的编号发送给客服。',
+          ],
+        },
+        {
+          title: '运营',
+          items: [
+            '移除了每次更新时自动发到聊天中的公告。更新消息改由运营人员直接发布。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'support/', label: { ko: '고객 지원', en: 'Support (Korean)', ja: 'サポート（韓国語）', zh: '客服（韩文）' } },
+    ],
+  },
+  {
     id: '2026-11-29-launch',
     date: '2026-11-29',
     type: 'notice',
