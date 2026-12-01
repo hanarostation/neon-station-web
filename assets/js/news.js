@@ -12,6 +12,8 @@
   const fixHref = (href) => {
     if (FOREIGN && href.includes('apps.apple.com/kr/')) return href.replace('apps.apple.com/kr/', 'apps.apple.com/');
     if (!FOREIGN || ext(href) || href.startsWith('#')) return href;
+    // Japanese versions exist for these pages; other languages use the English policy and Korean pages.
+    if (LANG === 'ja' && /^(privacy|support|delete-account)\/$/.test(href)) return '../' + href + 'ja/';
     if (href === 'privacy/') return '../privacy/en/';
     if (/^(privacy|terms|support|delete-account)\//.test(href)) return '../' + href;
     return href;

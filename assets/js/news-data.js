@@ -28,6 +28,111 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-01-v1-1-6',
+    date: '2026-12-01',
+    type: 'update',
+    status: 'pending',
+    version: '1.1.6',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.1.6 업데이트 안내 — 아이폰 복귀 레벨업 수정, 장비 Lv50, 진압열차 끝까지',
+      summary: '아이폰에서 앱을 다시 켤 때 비운 시간만큼 레벨이 한꺼번에 오르던 문제를 고쳤습니다. 진압열차는 쓰러질 때까지 싸우고, 무기상은 다음 등급 전에 지금 등급 Lv50까지 나옵니다.',
+      sections: [
+        {
+          title: '고친 것',
+          items: [
+            '아이폰에서 앱을 내렸다가 다시 켜면 자리를 비운 시간만큼 사냥 · 경험치가 한꺼번에 들어가 레벨이 오르던 문제를 고쳤습니다. 비운 시간은 오프라인 보상(코인)으로 정산됩니다.',
+            '보스전이 실제 전투 시간만큼 진행됩니다. 제한 시간 30초 안에 잡지 못하면 30초를 모두 채운 뒤 끝납니다.',
+            '머리 장비 일부의 착용 그림 오류를 고쳤습니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '무기상 장비: 다음 등급이 나오기 전(다음 등급 해금 바로 전 레벨)에 지금 등급 Lv50까지 나올 수 있습니다. 아이템 레벨 표시만 새 기준으로 바뀌고 능력치는 그대로입니다.',
+            '진압열차: 공격 1번은 쓰러질 때까지 싸웁니다. 10초가 지나면 열차가 폭주해 내 공격력의 20배로 때리고, 피해는 전투력 × 0.8 × 버틴 초입니다. 방어 · HP · 회복이 높을수록 오래 버텨 더 많이 칩니다.',
+            '배경음악: 전투 장면(특수 의뢰 · PVP · 개인 대전 · 보스전 · 진압열차)과 무기상 말고는 모든 메뉴에서 같은 곡이 이어집니다. [전투] 탭을 누를 때마다 6곡 중 하나로 바뀝니다.',
+            '시그니처 세트 최초 발견자 표시와 발견 채팅을 없앴습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.1.6 update — iPhone return fix, gear Lv50, Riot Train to the end',
+      summary: 'Fixed iPhone giving a burst of levels for the time away when you reopen the app. The Riot Train is now fought until you fall, and the Arms Dealer can give Lv50 of your current grade before the next grade.',
+      sections: [
+        {
+          title: 'Fixed',
+          items: [
+            'Fixed an iPhone issue where reopening the app after leaving it added all the hunting and XP from the time away at once, raising your level. Time away is now settled as offline rewards (Coins).',
+            'Boss fights now last as long as the actual battle. If you can\'t defeat the boss within the 30-second limit, the fight ends after the full 30 seconds.',
+            'Fixed errors in how some headgear looks when worn.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Arms Dealer gear: your current grade can now reach Lv50 before the next grade appears (the level right before the next grade unlocks). Only the item level display uses the new scale; stats are unchanged.',
+            'Riot Train: each attack is a fight until you fall. After 10 seconds the train goes berserk and hits for 20× your attack. Damage = combat power × 0.8 × seconds survived. The more defense, HP and regen you have, the longer you last and the more you deal.',
+            'Background music: every menu now keeps playing the same track, except battle scenes (Special Jobs · PVP · personal duels · boss fights · Riot Train) and the Arms Dealer. Each time you tap the [Battle] tab, it switches to one of 6 tracks.',
+            'Removed the Signature Set first-discoverer display and discovery chat messages.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.1.6 アップデートのお知らせ — iPhone復帰時のレベルアップ修正、装備Lv50、鎮圧列車は倒れるまで',
+      summary: 'iPhoneでアプリを再び開いたとき、離れていた時間ぶんレベルが一度に上がっていた問題を修正しました。鎮圧列車は倒れるまで戦い、武器商は次の等級の前に今の等級のLv50まで出ます。',
+      sections: [
+        {
+          title: '修正',
+          items: [
+            'iPhoneでアプリを閉じてから再び開くと、離れていた時間ぶんの狩り・経験値が一度に入りレベルが上がっていた問題を修正しました。離れていた時間はオフライン報酬（コイン）として精算されます。',
+            'ボス戦は実際の戦闘時間だけ進むようになりました。制限時間30秒以内に倒せなければ、30秒をすべて使い切ってから終わります。',
+            '一部の頭装備の着用見た目の不具合を修正しました。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '武器商の装備：次の等級が出る前（次の等級が解放される1つ前のレベル）に、今の等級のLv50まで出るようになりました。アイテムレベルの表示だけが新しい基準になり、能力値は変わりません。',
+            '鎮圧列車：1回の攻撃は倒れるまで戦います。10秒を過ぎると列車が暴走し、自分の攻撃力の20倍で攻撃してきます。ダメージ = 戦闘力 × 0.8 × 耐えた秒数です。防御・HP・回復が高いほど長く耐え、多くのダメージを与えます。',
+            'BGM：戦闘シーン（特殊依頼・PVP・個人対戦・ボス戦・鎮圧列車）と武器商以外は、すべてのメニューで同じ曲が続きます。［バトル］タブを押すたびに6曲のうち1曲に変わります。',
+            'シグネチャーセットの最初の発見者表示と発見チャットをなくしました。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.1.6 更新公告 — 修复 iPhone 返回时升级、装备 Lv50、镇压列车战至倒下',
+      summary: '修复了在 iPhone 上重新打开应用时，按离开时长一次性升级的问题。镇压列车改为战斗到倒下为止，军火商在下一等级出现前可出当前等级 Lv50。',
+      sections: [
+        {
+          title: '修复',
+          items: [
+            '修复了在 iPhone 上将应用切到后台再打开时，离开期间的狩猎与经验一次性加入导致等级提升的问题。离开的时间将按离线奖励（金币）结算。',
+            '首领战现在按实际战斗时间进行。若未能在 30 秒时限内击败首领，将在完整的 30 秒后结束。',
+            '修复了部分头部装备穿戴外观的错误。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '军火商装备：在下一等级出现之前（下一等级解锁的前一级），当前等级最高可出现 Lv50。只有物品等级的显示改用新标准，属性不变。',
+            '镇压列车：每次攻击都会战斗到倒下为止。10 秒后列车暴走，以你攻击力的 20 倍发起攻击。伤害 = 战斗力 × 0.8 × 坚持的秒数。防御、体力与恢复越高，坚持越久，造成的伤害越多。',
+            '背景音乐：除了战斗场景（特殊委托 · PVP · 个人对战 · 首领战 · 镇压列车）和军火商外，所有菜单都会持续播放同一首曲子。每次点击［战斗］页签都会换成 6 首中的一首。',
+            '移除了签名套装的首位发现者显示和发现聊天消息。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'news.html#2026-11-29-v1-1-5', label: { ko: '1.1.5 업데이트 안내', en: '1.1.5 update', ja: '1.1.5 アップデート', zh: '1.1.5 更新公告' } },
+    ],
+  },
+  {
     id: '2026-11-29-v1-1-5',
     date: '2026-11-29',
     type: 'update',
@@ -177,7 +282,7 @@ window.NS_NEWS = [
     links: [
       { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
       { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
-      { href: 'support/', label: { ko: '고객 지원', en: 'Support (Korean)', ja: 'サポート（韓国語）', zh: '客服（韩文）' } },
+      { href: 'support/', label: { ko: '고객 지원', en: 'Support (Korean)', ja: 'サポート', zh: '客服（韩文）' } },
     ],
   },
   {
@@ -522,8 +627,8 @@ window.NS_NEWS = [
       ],
     },
     links: [
-      { href: 'privacy/', label: { ko: '개인정보처리방침', en: 'Privacy policy', ja: 'プライバシーポリシー（英語）', zh: '隐私政策（英文）' } },
-      { href: 'delete-account/', label: { ko: '계정 삭제 안내', en: 'Delete your account', ja: 'アカウント削除（韓国語）', zh: '删除账号（韩文）' } },
+      { href: 'privacy/', label: { ko: '개인정보처리방침', en: 'Privacy policy', ja: 'プライバシーポリシー', zh: '隐私政策（英文）' } },
+      { href: 'delete-account/', label: { ko: '계정 삭제 안내', en: 'Delete your account', ja: 'アカウント削除', zh: '删除账号（韩文）' } },
     ],
   },
   {
@@ -960,9 +1065,9 @@ window.NS_NEWS = [
       ],
     },
     links: [
-      { href: 'privacy/', label: { ko: '개인정보처리방침', en: 'Privacy policy', ja: 'プライバシーポリシー（英語）', zh: '隐私政策（英文）' } },
+      { href: 'privacy/', label: { ko: '개인정보처리방침', en: 'Privacy policy', ja: 'プライバシーポリシー', zh: '隐私政策（英文）' } },
       { href: 'terms/', label: { ko: '이용약관', en: 'Terms (Korean)', ja: '利用規約（韓国語）', zh: '用户协议（韩文）' } },
-      { href: 'support/', label: { ko: '고객 지원', en: 'Support (Korean)', ja: 'サポート（韓国語）', zh: '客服（韩文）' } },
+      { href: 'support/', label: { ko: '고객 지원', en: 'Support (Korean)', ja: 'サポート', zh: '客服（韩文）' } },
     ],
   },
   {
