@@ -28,10 +28,127 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-03-v1-1-7',
+    date: '2026-12-03',
+    type: 'update',
+    status: 'live',
+    version: '1.1.7',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.1.7 업데이트 안내 — 라인 팀 임무, 메트릭스 공격, 크리스마스, 패배 규칙',
+      summary: '승무원과 함께하는 라인 팀 임무, 계정 Lv70부터 도전하는 메트릭스 공격, 크리스마스 외형 · 세트 · 배경음악이 추가되었습니다. 전투에서 지면 이제 이전 스테이지로 물러납니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '라인 › 팀 임무: 매일 5개 중 2개를 골라 승무원을 모집하고, 함께한 승무원의 전투력 합으로 토벌합니다. 모집은 나 포함 최대 3명, 다른 승무원이 아무도 오지 않으면 취소되고 횟수는 돌려받습니다.',
+            '팀 임무 보상: 모집한 사람은 크롬 · 식량 · 코인 · 칩, 도운 사람은 토큰. 팀 임무 칭호 10종이 생겼습니다.',
+            '온라인 › 메트릭스 공격(계정 Lv70): 사이보그 AI 보스 100단계에 하루 3번, 한 번에 30초 동안 도전합니다. 처음 쓰러뜨린 단계마다 크롬 · 식량 · 칩을 받고, 이번 주에 준 피해로 주간 메트릭스 랭킹이 매겨집니다.',
+            '크리스마스: 파레트 빌더 › 도감 › 크리스마스에서 루돌프 · 산타 · 크리스마스 트리 외형 18종을 도면 조각과 명성으로 해금해 도색합니다. 세트 3종(71~73)을 맞추면 세트 효과와 전용 프로필 · 칭호를 받습니다.',
+            '크리스마스 배경음악: 12월 1일부터 1월 6일까지 [전투] 탭을 누를 때 나오는 곡에 크리스마스 곡이 섞입니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '전투: 보스 · 몹 상관없이 지면 이전 스테이지의 처음으로 물러납니다. 센 장비를 빼서 지금 자리의 몹을 이기지 못하면 쓰러지고 한 스테이지씩 물러납니다.',
+            '보스전 체력 바가 실제 체력만큼 줄어듭니다. 보스 · 내 체력을 숫자로 보여 주고, 맞을 때마다 피해가 뜹니다.',
+            '임플란트 · 펫에 잠금이 생겼습니다(분해 · 방출 · 일괄 판매에서 보호). 보유 목록은 40칸씩 [더 보기]로 펼쳐 메뉴가 가벼워졌습니다.',
+            '라인 메뉴(노선 · 진압열차 · 팀 임무 · 승무원 · 다른 라인 · 노선 무전)가 화면 아래 한 상자로 모였습니다.',
+            '시그니처 세트가 73종이 되어 「시그니처 마스터」 칭호 목표도 73종으로 늘었습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.1.7 update — Line Team Missions, Matrix Assault, Christmas, defeat rules',
+      summary: 'Team Missions with your Line crew, Matrix Assault from account Lv70, and Christmas looks, sets and music have arrived. Losing a fight now sends you back to the previous stage.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'Line › Team Missions: each day pick 2 of 5 missions, recruit crew and win with your combined combat power. Up to 3 people including you; if no other crew member joins, the mission is canceled and your run is returned.',
+            'Team Mission rewards: the recruiter gets Chrome · Food · Coins · Chips, helpers get Tokens. 10 new Team Mission titles.',
+            'Online › Matrix Assault (account Lv70): take on 100 stages of cyborg AI bosses, 3 runs a day, 30 seconds each. Each stage cleared for the first time gives Chrome · Food · Chips, and the damage you deal this week ranks you on the weekly Matrix ranking.',
+            'Christmas: in Palette Builder › Collection › Christmas, unlock 18 Rudolph · Santa · Christmas Tree looks with Blueprint shards and Fame and paint them on. Complete the 3 sets (71–73) for set effects and exclusive profiles and titles.',
+            'Christmas music: from December 1 to January 6, a Christmas track joins the tracks that play when you tap the [Battle] tab.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Battle: losing to a boss or mob sends you back to the start of the previous stage. If you remove strong gear and can\'t beat the mobs where you are, you fall and retreat one stage at a time.',
+            'Boss HP bars now drop by actual HP. Boss and player HP are shown as numbers, with damage popping on each hit.',
+            'Implants and pets can now be locked (protected from dismantle · release · bulk sell). Owned lists show 40 at a time with [Show more], so the menus are lighter.',
+            'The Line menu (Route · Riot Train · Team Missions · Crew · Other Lines · Line Radio) now sits in one box at the bottom of the screen.',
+            'Signature Sets now number 73, so the 「Signature Master」 title goal rises to 73 too.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.1.7 アップデートのお知らせ — ラインのチーム任務、マトリックス攻撃、クリスマス、敗北ルール',
+      summary: '乗務員と挑むラインのチーム任務、アカウントLv70から挑戦できるマトリックス攻撃、クリスマスの外見・セット・BGMが追加されました。戦闘で負けると前のステージに戻るようになりました。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            'ライン › チーム任務：毎日5つから2つを選んで乗務員を募集し、参加した乗務員の戦闘力の合計で討伐します。募集は自分を含めて最大3人。ほかの乗務員が誰も来なければ取り消され、回数は戻ります。',
+            'チーム任務の報酬：募集した人はクローム・食料・コイン・チップ、手伝った人はトークン。チーム任務の称号10種が加わりました。',
+            'オンライン › マトリックス攻撃（アカウントLv70）：サイボーグAIボス100段階に1日3回、1回30秒で挑みます。初めて倒した段階ごとにクローム・食料・チップがもらえ、今週与えたダメージで週間マトリックスランキングが決まります。',
+            'クリスマス：パレットビルダー › 図鑑 › クリスマスで、ルドルフ・サンタ・クリスマスツリーの外見18種を設計図の欠片と名声で解放して塗装できます。セット3種（71〜73）をそろえるとセット効果と専用プロフィール・称号がもらえます。',
+            'クリスマスBGM：12月1日から1月6日まで、［バトル］タブを押したときに流れる曲にクリスマスの曲が加わります。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '戦闘：ボス・雑魚に関係なく負けると前のステージの最初に戻ります。強い装備を外して今の場所の敵に勝てないと倒れ、1ステージずつ後退します。',
+            'ボス戦の体力バーが実際の体力どおりに減ります。ボスと自分の体力を数字で表示し、命中ごとにダメージが出ます。',
+            'インプラント・ペットにロックを追加しました（分解・放出・一括売却から保護）。所持リストは40マスずつ［もっと見る］で展開し、メニューが軽くなりました。',
+            'ラインのメニュー（路線・鎮圧列車・チーム任務・乗務員・ほかのライン・路線無線）が画面下の1つの枠にまとまりました。',
+            'シグネチャーセットが73種になり、「シグネチャーマスター」称号の目標も73種に増えました。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.1.7 更新公告 — 线路小队任务、矩阵攻击、圣诞、战败规则',
+      summary: '新增与乘务员共同执行的线路小队任务、账号 Lv70 起可挑战的矩阵攻击，以及圣诞外观 · 套装 · 背景音乐。战斗失败后现在会退回上一关。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '线路 › 小队任务：每天从 5 个任务中选 2 个招募乘务员，以参与乘务员的战力总和讨伐。招募最多 3 人（含自己）；若没有其他乘务员加入，任务取消并返还次数。',
+            '小队任务奖励：招募者获得铬 · 食粮 · 金币 · 芯片，协助者获得代币。新增 10 个小队任务称号。',
+            '在线 › 矩阵攻击（账号 Lv70）：挑战 100 阶段的赛博格 AI 首领，每天 3 次，每次 30 秒。每个首次击破的阶段可获得铬 · 食粮 · 芯片，并按本周造成的伤害进入每周矩阵排行。',
+            '圣诞：在 调色板工坊 › 图鉴 › 圣诞 中，用图纸碎片和名声解锁鲁道夫 · 圣诞老人 · 圣诞树外观 18 种并涂装。凑齐 3 个套装（71~73）可获得套装效果与专属头像 · 称号。',
+            '圣诞背景音乐：12 月 1 日至 1 月 6 日，点击［战斗］页签时播放的曲目中会加入圣诞曲。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '战斗：无论败给首领还是小怪，都会退回上一关的开头。卸下强力装备后若打不过当前小怪，就会倒下并逐关后退。',
+            '首领战体力条按实际体力减少。以数字显示首领与自身体力，每次命中都会显示伤害。',
+            '植入体 · 宠物新增锁定（防止分解 · 放生 · 批量出售）。持有列表每次显示 40 格，可用［查看更多］展开，菜单更流畅。',
+            '线路菜单（线路 · 镇压列车 · 小队任务 · 乘务员 · 其他线路 · 线路无线电）集中到画面下方的一个框中。',
+            '签名套装增至 73 种，「签名大师」称号的目标也随之增至 73 种。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'news.html#2026-12-01-v1-1-6', label: { ko: '1.1.6 업데이트 안내', en: '1.1.6 update', ja: '1.1.6 アップデート', zh: '1.1.6 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-01-v1-1-6',
     date: '2026-12-01',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.1.6',
     platforms: ['Android', 'iOS'],
     ko: {
@@ -136,7 +253,7 @@ window.NS_NEWS = [
     id: '2026-11-29-v1-1-5',
     date: '2026-11-29',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.1.5',
     platforms: ['Android', 'iOS'],
     ko: {
