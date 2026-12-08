@@ -28,6 +28,236 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-07-v1-1-9',
+    date: '2026-12-07',
+    type: 'update',
+    status: 'live',
+    version: '1.1.9',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.1.9 업데이트 안내 — PVP 실전 전투, 임플란트 기술 버튼, 라인 Lv50',
+      summary: 'PVP와 채팅 결투가 확률이 아닌 실제 전투로 바뀌었습니다. 특수 의뢰 · 진압열차에서 임플란트 기술을 직접 쓸 수 있고, 라인은 최고 Lv50 · 정원 50명까지 커집니다.',
+      sections: [
+        {
+          title: '바뀐 것',
+          items: [
+            'PVP · 채팅 결투가 실제 전투로 바뀌었습니다. 두 사람의 능력치(공격력 · 체력 · 방어 · 공격 속도 · 치명타 · 회피 · 펫 · 임플란트 기술)로 한 대씩 주고받아 승패가 정해집니다. 전투력이 높을수록 거의 이기고, 비슷할 때만 치명타 · 회피에 따라 갈립니다.',
+            '승패는 서버가 판정합니다. 체력 바는 공격이 맞는 순간에만, 실제로 받은 피해만큼 줄어듭니다.',
+            '라인 › 토큰 상점: 재화는 지금 내 특수 의뢰 보상(클리어한 최고 레벨)의 1.2배를 받습니다. 그만큼 토큰 값이 50~60으로 올랐습니다.',
+            '라인 최고 레벨이 50으로, 정원이 최대 50명으로 늘었습니다.',
+          ],
+        },
+        {
+          title: '새로운 것',
+          items: [
+            '특수 의뢰 · 진압열차: 임플란트 기술 버튼이 생겼습니다. 막대가 다 차면 눌러 쓰세요(타격 기술은 적을 바로 쓰러뜨리거나 열차를 한 번 더 때리고, 회복 기술은 체력을 채웁니다). [전투] 탭은 예전처럼 자동입니다.',
+            '라인 › 팀 임무: 같은 라인 승무원이 모집 중이고 내가 도울 수 있으면 화면 왼쪽 아래에 알림이 뜹니다. 누르면 팀 임무로 갑니다.',
+          ],
+        },
+        {
+          title: '고친 것',
+          items: [
+            '라인 › 노선 무전: 열면 최근 무전(맨 아래)부터 보이고, 새 무전이 오면 아래로 내려갑니다.',
+            '영어 · 중국어 · 일본어에서 아이템 능력치와 일부 이름이 한국어로 보이던 문제를 고쳤습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.1.9 update — real PVP fights, implant skill buttons, Line Lv50',
+      summary: 'PVP and chat duels are now real fights instead of odds. You can use implant skills yourself in Special Jobs and the Riot Train, and Lines grow to Lv50 with up to 50 members.',
+      sections: [
+        {
+          title: 'Changed',
+          items: [
+            'PVP and chat duels are now real fights. Both players trade blows using their actual stats (Attack, HP, Defense, Attack speed, Crit, Evasion, pets and implant skills). The higher Combat Power almost always wins; only close matches are decided by crits and evasion.',
+            'The server decides the result. HP bars drop only when an attack lands, by the actual damage taken.',
+            'Line › Token Shop: currencies now give 1.2× your current Special Job reward (your highest cleared level). Token prices rose to 50–60 to match.',
+            'Line max level is now 50, with up to 50 members.',
+          ],
+        },
+        {
+          title: 'New',
+          items: [
+            'Special Jobs and Riot Train: implant skill buttons added. Tap a skill when its bar is full (strike skills take down the current enemy or hit the train once more; heal skills restore HP). The [Battle] tab stays automatic.',
+            'Line › Team Missions: when a crewmate in your Line is recruiting and you can help, a notice appears at the bottom left. Tap it to open Team Missions.',
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            'Line › Line Radio: opens at the latest messages (bottom) and scrolls down when new ones arrive.',
+            'Fixed item stats and some names showing in Korean in English, Chinese and Japanese.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.1.9 アップデートのお知らせ — PVPが実際の戦闘に、インプラント技術ボタン、ラインLv50',
+      summary: 'PVPとチャット決闘が確率ではなく実際の戦闘になりました。特殊依頼・鎮圧列車ではインプラント技術を自分で使え、ラインは最高Lv50・定員50人まで大きくなります。',
+      sections: [
+        {
+          title: '変更点',
+          items: [
+            'PVP・チャット決闘が実際の戦闘になりました。2人の能力値（攻撃力・HP・防御・攻撃速度・会心・回避・ペット・インプラント技術）で殴り合って勝敗が決まります。戦闘力が高いほどほぼ勝ち、近いときだけ会心・回避で決まります。',
+            '勝敗はサーバーが判定します。HPバーは攻撃が当たった瞬間にだけ、実際に受けたダメージ分だけ減ります。',
+            'ライン › トークンショップ：通貨は今の自分の特殊依頼報酬（クリアした最高レベル）の1.2倍を受け取れます。そのぶんトークンの値段が50〜60に上がりました。',
+            'ラインの最高レベルが50に、定員が最大50人に増えました。',
+          ],
+        },
+        {
+          title: '新しい内容',
+          items: [
+            '特殊依頼・鎮圧列車：インプラント技術ボタンが追加されました。バーが満タンになったら押して使います（打撃技術は敵をすぐ倒すか列車をもう一度攻撃し、回復技術はHPを回復します）。［バトル］タブは今まで通り自動です。',
+            'ライン › チーム任務：同じラインの乗務員が募集中で手伝えるとき、画面左下に通知が出ます。押すとチーム任務へ移動します。',
+          ],
+        },
+        {
+          title: '修正',
+          items: [
+            'ライン › 路線無線：開くと最新の無線（一番下）から表示され、新しい無線が来ると下へスクロールします。',
+            '英語・中国語・日本語で、アイテムの能力値や一部の名前が韓国語で表示される問題を修正しました。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.1.9 更新公告 — PVP 改为真实战斗、植入体技能按钮、线路 Lv50',
+      summary: 'PVP 与聊天决斗由概率判定改为真实战斗。特殊委托 · 镇压列车中可以亲手使用植入体技能，线路最高可达 Lv50、成员上限 50 人。',
+      sections: [
+        {
+          title: '变更',
+          items: [
+            'PVP 与聊天决斗改为真实战斗。双方按实际属性（攻击力 · 体力 · 防御 · 攻击速度 · 暴击 · 闪避 · 宠物 · 植入体技能）轮流攻击决定胜负。战斗力越高基本必胜，只有接近时才由暴击 · 闪避决定。',
+            '胜负由服务器判定。生命条只在攻击命中时，按实际受到的伤害减少。',
+            '线路 › 代币商店：货币改为按当前特殊委托奖励（已通关的最高等级）的 1.2 倍发放，代币价格相应提高到 50~60。',
+            '线路最高等级提高到 50，成员上限提高到 50 人。',
+          ],
+        },
+        {
+          title: '新增',
+          items: [
+            '特殊委托 · 镇压列车：新增植入体技能按钮。进度条充满后点击使用（打击技能立即击倒敌人或再打列车一次，恢复技能回复体力）。［战斗］页签仍为自动。',
+            '线路 › 小队任务：同一线路的乘务员正在招募且你可以支援时，屏幕左下角会出现提示。点击即可前往小队任务。',
+          ],
+        },
+        {
+          title: '修复',
+          items: [
+            '线路 › 线路无线电：打开时从最新消息（最下方）显示，有新消息时自动移到最下方。',
+            '修复了英语、中文、日语中物品属性和部分名称显示为韩语的问题。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'news.html#2026-12-05-v1-1-8', label: { ko: '1.1.8 업데이트 안내', en: '1.1.8 update', ja: '1.1.8 アップデート', zh: '1.1.8 更新公告' } },
+    ],
+  },
+  {
+    id: '2026-12-05-v1-1-8',
+    date: '2026-12-05',
+    type: 'update',
+    status: 'live',
+    version: '1.1.8',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.1.8 업데이트 안내 — 계정 중복 · 메뉴 멈춤 · 체력 바 수정, 팀 임무 도움 제한 해제',
+      summary: '네트워크가 늦게 붙을 때 계정이 새로 만들어지던 문제, 임플란트 · 펫이 많을 때 메뉴가 멈추던 문제, 체력 바가 멈춰 있던 문제를 고쳤습니다.',
+      sections: [
+        {
+          title: '고친 것',
+          items: [
+            '앱을 오래 내려 두었다가 네트워크가 붙기 전에 켜면 서버 계정이 새로 만들어져 라인 · PVP에서 다른 사람처럼 보이던 문제를 고쳤습니다.',
+            '보유한 임플란트 · 펫이 많으면 메뉴를 열 때 앱이 멈추던 문제를 고쳤습니다.',
+            '전투 · 진압열차에서 내 체력 바가 낮은 곳에 멈춰 있던 문제를 고쳤습니다. 방치 사냥 체력 바는 실제 받는 피해와 회복으로 줄고 찹니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '라인 › 팀 임무: 하루 도움 5번 제한이 없어졌습니다. 성공 보상은 그날 임무가 정해질 때 함께 정해져 모집 전부터 보입니다.',
+            '파레트 빌더 › 도감: 싱귤래리티 이상 외형은 도면 조각과 명성을 함께 써서 해금합니다(싱귤래리티 100 · 퀀텀 200 · 보이드 300 · 오리진 400).',
+            '라인 › 토큰 상점: 재화(코인 · 크롬 · 식량 · 명성 · 칩)를 하루 20번까지 살 수 있습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.1.8 update — duplicate account, menu freeze and HP bar fixes, no Team Mission help limit',
+      summary: 'Fixed a new account being made when the network connected late, menus freezing with many implants or pets, and HP bars getting stuck.',
+      sections: [
+        {
+          title: 'Fixed',
+          items: [
+            'Fixed an issue where opening the app after a long break, before the network connected, created a new server account so you looked like a different player in Lines and PVP.',
+            'Fixed the app freezing when opening the Implant or Pet menu with many items.',
+            'Fixed your HP bar getting stuck low in Battle and the Riot Train. The idle-hunt HP bar now drops and refills with the actual damage taken and healing.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Line › Team Missions: the 5-helps-per-day limit is gone. Success rewards are set when the day\'s missions are drawn, so you can see them before recruiting.',
+            'Palette Builder › Collection: looks of Singularity and above cost Fame along with Blueprint shards (Singularity 100 · Quantum 200 · Void 300 · Origin 400).',
+            'Line › Token Shop: currencies (Coins · Chrome · Food · Fame · Chips) can be bought up to 20 times a day.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.1.8 アップデートのお知らせ — アカウント重複・メニュー停止・体力バーの修正、チーム任務の支援制限なし',
+      summary: 'ネットワークへの接続が遅れたときにアカウントが新しく作られる問題、インプラント・ペットが多いとメニューが止まる問題、体力バーが止まる問題を修正しました。',
+      sections: [
+        {
+          title: '修正',
+          items: [
+            'アプリを長く閉じたあと、ネットワークにつながる前に起動するとサーバーアカウントが新しく作られ、ライン・PVPで別人のように見えていた問題を修正しました。',
+            'インプラント・ペットを多く持っているとメニューを開いたときにアプリが止まる問題を修正しました。',
+            '戦闘・鎮圧列車で自分の体力バーが低い位置で止まる問題を修正しました。放置狩りの体力バーは実際に受けるダメージと回復で増減します。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            'ライン › チーム任務：1日5回の支援制限をなくしました。成功報酬はその日の任務が決まるときに一緒に決まり、募集前から見られます。',
+            'パレットビルダー › 図鑑：シンギュラリティ以上の外見は設計図の欠片と名声を両方使って解放します（シンギュラリティ100・クォンタム200・ヴォイド300・オリジン400）。',
+            'ライン › トークンショップ：通貨（コイン・クローム・食料・名声・チップ）を1日20回まで購入できます。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.1.8 更新公告 — 修复账号重复、菜单卡死与生命条，小队任务取消支援次数限制',
+      summary: '修复了网络连接较慢时会新建账号的问题、植入体 · 宠物较多时菜单卡死的问题，以及生命条停住不动的问题。',
+      sections: [
+        {
+          title: '修复',
+          items: [
+            '修复了长时间关闭应用后、在网络连接前打开时会新建服务器账号，导致在线路和 PVP 中显示为另一名玩家的问题。',
+            '修复了植入体 · 宠物数量多时打开菜单应用卡死的问题。',
+            '修复了战斗 · 镇压列车中我的生命条停在低位的问题。挂机狩猎的生命条现在按实际受到的伤害和恢复增减。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '线路 › 小队任务：取消每天支援 5 次的限制。成功奖励在当天任务确定时一并确定，招募前即可查看。',
+            '调色板工坊 › 图鉴：奇点及以上外观需要同时消耗图纸碎片和名声解锁（奇点 100 · 量子 200 · 虚空 300 · 起源 400）。',
+            '线路 › 代币商店：货币（金币 · 铬 · 食粮 · 名声 · 芯片）每天最多可购买 20 次。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'news.html#2026-12-03-v1-1-7', label: { ko: '1.1.7 업데이트 안내', en: '1.1.7 update', ja: '1.1.7 アップデート', zh: '1.1.7 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-03-v1-1-7',
     date: '2026-12-03',
     type: 'update',
