@@ -699,3 +699,7 @@ html:lang(en) body { word-break: normal; }
 }
 .pagelinks a.get { background: var(--cyan); color: var(--bg); border-color: var(--cyan); }
 .pagelinks a.get:hover { background: var(--yellow); border-color: var(--yellow); color: var(--bg); }
+
+/* 78 sets: keep the list in a scrolling panel so the page stays short */
+.sets { max-height: 780px; overflow-y: auto; padding-right: 6px; overscroll-behavior: contain; scrollbar-color: var(--line) transparent; }
+@media (max-width: 640px) { .sets { max-height: 620px; } }

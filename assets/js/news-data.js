@@ -28,6 +28,253 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-08-v1-2-1',
+    date: '2026-12-08',
+    type: 'update',
+    status: 'live',
+    version: '1.2.1',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.2.1 업데이트 안내 — 기술 AUTO, 팀 임무 6명, 프리셋 5칸, 채팅 전송 수정',
+      summary: '특수 의뢰 · 진압열차 · 메트릭스에 기술 AUTO가 생기고, 팀 임무는 최대 6명까지 함께합니다. 채팅이 「보내지 못했습니다」로 실패하던 문제도 고쳤습니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '특수 의뢰 · 진압열차 · 메트릭스: 기술 버튼 옆에 AUTO가 생겼습니다. 켜면 임플란트 기술이 저절로 나갑니다(세 화면 공용).',
+            '파레트 빌더 › 스타일: 외형 프리셋이 5칸으로 늘었습니다.',
+            '라인 › 팀 임무: 나를 포함해 최대 6명까지 함께합니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '특수 의뢰는 전투 중에 나갈 수 없고, 보상은 전투가 끝날 때 들어옵니다.',
+            '라인 › 팀 임무: 도운 임무가 끝나면 맨 위에 성공 · 실패가 나오고, [확인]을 눌러야 토큰을 받습니다. 확인하기 전에는 다른 임무를 도울 수 없습니다.',
+            '파레트 빌더 › 도감: 메카닉이 종류 칩 「크리스마스」 옆으로 옮겨졌습니다.',
+          ],
+        },
+        {
+          title: '고친 것',
+          items: [
+            '[전투] 스테이지가 넘어갈 때 · 보스 스테이지 · 빠른 사냥에서 처치 수와 웨이브가 화면과 어긋나던 문제를 고쳤습니다.',
+            '[채팅] · 노선 무전이 「보내지 못했습니다」로 실패하던 문제를 고쳤습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.2.1 update — skill AUTO, 6-person Team Missions, 5 presets, chat send fix',
+      summary: 'Special Jobs, the Riot Train and Matrix get a skill AUTO switch, and Team Missions take up to 6 people. Chat messages failing with 「Couldn\'t send」 are fixed.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'Special Jobs · Riot Train · Matrix: an AUTO button now sits next to the skill buttons. Turn it on to fire implant skills automatically (shared by all three).',
+            'Palette Builder › Style: look presets increased to 5 slots.',
+            'Line › Team Missions: up to 6 members including you.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'You can\'t leave a Special Job mid-battle, and the reward arrives when the battle ends.',
+            'Line › Team Missions: when a mission you helped ends, its success or failure appears at the top. Tap [OK] to receive your Tokens. You can\'t help another mission until you confirm.',
+            'Palette Builder › Collection: Mechanic moved next to the 「Christmas」 chip.',
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            '[Battle] Fixed kills and waves not matching the screen at stage changes, on boss stages and during fast hunting.',
+            '[Chat] Fixed Chat and Line Radio messages failing with 「Couldn\'t send」.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.2.1 アップデートのお知らせ — 技術AUTO、チーム任務6人、プリセット5枠、チャット送信の修正',
+      summary: '特殊依頼・鎮圧列車・マトリックスに技術のAUTOが加わり、チーム任務は最大6人で挑めます。チャットが「送信できませんでした」で失敗する問題も修正しました。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            '特殊依頼・鎮圧列車・マトリックス：技術ボタンの横にAUTOを追加しました。オンにするとインプラント技術が自動で発動します（3画面共通）。',
+            'パレットビルダー › スタイル：外見プリセットが5枠に増えました。',
+            'ライン › チーム任務：自分を含めて最大6人まで参加できます。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '特殊依頼は戦闘中に退出できず、報酬は戦闘終了時に入ります。',
+            'ライン › チーム任務：手伝った任務が終わると一番上に成功・失敗が表示され、［確認］を押すとトークンを受け取れます。確認するまでほかの任務は手伝えません。',
+            'パレットビルダー › 図鑑：メカニックが「クリスマス」の横に移りました。',
+          ],
+        },
+        {
+          title: '修正',
+          items: [
+            '［バトル］ステージが変わるとき・ボスステージ・速い狩りで、討伐数とウェーブが画面と合わなかった問題を修正しました。',
+            '［チャット］チャット・路線無線が「送信できませんでした」で失敗する問題を修正しました。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.2.1 更新公告 — 技能 AUTO、小队任务 6 人、预设 5 格、修复聊天发送',
+      summary: '特殊委托 · 镇压列车 · 矩阵新增技能 AUTO，小队任务最多 6 人同行。同时修复了聊天显示「发送失败」的问题。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '特殊委托 · 镇压列车 · 矩阵：技能按钮旁新增 AUTO。开启后植入体技能会自动发动（三个画面共用）。',
+            '调色板工坊 › 风格：外观预设增加到 5 格。',
+            '线路 › 小队任务：连同自己最多 6 人参加。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '特殊委托战斗中无法离开，奖励在战斗结束时发放。',
+            '线路 › 小队任务：协助的任务结束后，最上方会显示成功或失败，点击［确认］才会领取代币。确认之前不能协助其他任务。',
+            '调色板工坊 › 图鉴：机甲移到了「圣诞」旁边。',
+          ],
+        },
+        {
+          title: '修复',
+          items: [
+            '［战斗］修复了切换关卡时、首领关卡和快速狩猎中击杀数与波次和画面不一致的问题。',
+            '［聊天］修复了聊天和线路无线电显示「发送失败」的问题。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'news.html#2026-12-08-v1-2-0', label: { ko: '1.2.0 업데이트 안내', en: '1.2.0 update', ja: '1.2.0 アップデート', zh: '1.2.0 更新公告' } },
+    ],
+  },
+  {
+    id: '2026-12-08-v1-2-0',
+    date: '2026-12-08',
+    type: 'update',
+    status: 'live',
+    version: '1.2.0',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.2.0 업데이트 안내 — 초월, 메카닉 외형, 펫 강화, 메트릭스 주간 보상',
+      summary: '무기상 Lv50에서 장착 칸에 별을 올리는 초월이 열립니다. 메카닉 외형 30종과 세트 5종, 펫 강화, 메트릭스 주간 순위 보상이 생기고, 전투 화면과 숫자를 맞췄습니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '초월: 무기상이 Lv50(최고 레벨)이 되면 무기상 화면 「장착 장비」 아래에 초월이 열리고 초월 가이드가 나옵니다. 장착 칸에 별을 ★10까지 올려 그 칸 오리진 장비의 공격 · HP · 방어를 키웁니다(별마다 ×1.25).',
+            '초월 재료인 초월 코어는 오리진 장비를 팔면(일괄 판매 · 자동 뽑기 판매 포함) 1개씩 모입니다. 별은 장비가 아니라 칸에 남아 더 좋은 오리진으로 바꿔 껴도 그대로이고, 대기 시간은 ★1 6시간 ~ ★10 72시간, 실패는 없습니다.',
+            '파레트 빌더 › 도감 › 메카닉: 거대 로봇풍 프레임 장갑 5벌(외형 30종). 한 칸에 도면 조각 800 + 명성 400으로 해금하고, 다섯 칸을 맞추면 메카닉 세트(74~78) 효과와 전용 프로필을 얻습니다.',
+            '펫 강화: 싱귤래리티 이상 펫은 식량과 명성으로 +1, +2 … 강화합니다(최대 5 × (등급 + 1)). 레벨마다 부 옵션 +8% · 펫 공격 +3%.',
+            '메트릭스 공격: 주간 순위 보상이 생겼습니다. 월요일 09:00에 순위가 확정되고 메트릭스 화면에서 받습니다(1위 = 내 최고 단계 첫 격파 보상 × 10 + 크레딧 100).',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '[전투] 화면과 숫자를 맞췄습니다. 적은 내 공격이 맞는 순간에 쓰러지고, 처치 수 · 웨이브 · 적 체력 바는 화면에서 쓰러진 적 기준으로 오릅니다. 보스전 · 진압열차 · 메트릭스 · 특수 의뢰 체력 바도 맞는 순간에만 줄어듭니다.',
+            '[전투] 임플란트 기술: AUTO를 끄면 기술 버튼으로 직접 씁니다(전투 탭을 보고 있을 때만, 다른 화면 · 오프라인은 자동과 같습니다).',
+            'PVP · 결투: 시간 제한(60초)이 없어지고 한쪽이 쓰러질 때까지 싸웁니다. 60초가 지나면 「과열」 — 재생 · 회복이 멈추고 주는 피해가 5초마다 커집니다. 예상 승률 표시는 없앴습니다.',
+            '초월 코어와 별은 서버가 확인하고, PVP 대전 판정에도 별이 그대로 들어갑니다.',
+            '라인 › 팀 임무 알림이 화면 오른쪽 아래(자동 뽑기 표시 위)로 옮겨졌습니다.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.2.0 update — Transcend, Mechanic looks, pet upgrades, weekly Matrix rewards',
+      summary: 'Transcend opens at Arms Dealer Lv50 to raise stars on equipment slots. 30 Mechanic looks and 5 sets, pet upgrades and weekly Matrix ranking rewards arrive, and the battle screen now matches the numbers.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'Transcend: when the Arms Dealer reaches Lv50 (max level), Transcend opens under 「Equipped gear」 on the Arms Dealer screen and the Transcend guide appears. Raise stars up to ★10 on a slot to boost the Attack · HP · Defense of the Origin gear in it (×1.25 per star).',
+            'Transcend Cores, the material, come one at a time from selling Origin gear (including bulk sell and Auto Trade sales). Stars stay on the slot, not the gear, so they still apply when you swap in better Origin gear. Waits run from 6 hours (★1) to 72 hours (★10), and it never fails.',
+            'Palette Builder › Collection › Mechanic: 5 giant-robot style frame armors (30 looks). Unlock each slot for 800 Blueprint shards + 400 Fame, and match five slots for a Mechanic set (74–78) effect and an exclusive profile.',
+            'Pet upgrades: Singularity or higher pets can be upgraded +1, +2 … with Food and Fame (max 5 × (grade + 1)). Each level: sub stats +8% · pet attack +3%.',
+            'Matrix Assault: weekly ranking rewards added. Ranks lock at 09:00 on Monday and you claim them on the Matrix screen (1st = your best stage\'s first-clear reward × 10 + 100 Credits).',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            '[Battle] The screen and the numbers now match. Enemies fall the moment your attack lands, and kills · waves · enemy HP bars follow the enemies that actually fell on screen. HP bars in boss fights · Riot Train · Matrix · Special Jobs also drop only when a hit lands.',
+            '[Battle] Implant skills: turn AUTO off to use skills with their buttons (only while the Battle tab is open; other screens and offline work like AUTO).',
+            'PVP · Duels: the 60-second limit is gone, and fights continue until one side falls. After 60 seconds comes 「Overheat」: regeneration and healing stop, and damage grows every 5 seconds. The expected win rate is no longer shown.',
+            'Transcend Cores and stars are verified by the server, and stars count in PVP results too.',
+            'Line › Team Missions alert moved to the bottom right (above the Auto Trade badge).',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.2.0 アップデートのお知らせ — 超越、メカニック外見、ペット強化、マトリックス週間報酬',
+      summary: '武器商Lv50で装備枠に星を上げる超越が開きます。メカニック外見30種とセット5種、ペット強化、マトリックスの週間順位報酬が加わり、戦闘画面と数値を合わせました。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            '超越：武器商がLv50（最高レベル）になると武器商画面「装備中の装備」の下に超越が開き、超越ガイドが表示されます。装備枠に星を★10まで上げ、その枠のオリジン装備の攻撃・HP・防御を強化します（星ごとに×1.25）。',
+            '材料の超越コアは、オリジン装備を売ると（一括売却・自動取引の売却を含む）1個ずつ集まります。星は装備ではなく枠に残るので、より良いオリジンに付け替えてもそのまま。待ち時間は★1の6時間〜★10の72時間で、失敗はありません。',
+            'パレットビルダー › 図鑑 › メカニック：巨大ロボット風フレーム装甲5機（外見30種）。1枠ごとに設計図の欠片800 + 名声400で解放し、5枠そろえるとメカニックセット（74〜78）の効果と専用プロフィールを獲得します。',
+            'ペット強化：シンギュラリティ以上のペットは食料と名声で+1、+2…と強化します（最大 5 ×（等級 + 1））。レベルごとにサブ能力+8%・ペット攻撃+3%。',
+            'マトリックス攻撃：週間順位報酬を追加しました。月曜09:00に順位が確定し、マトリックス画面で受け取ります（1位 = 最高段階の初回撃破報酬 × 10 + クレジット100）。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '［バトル］画面と数値を合わせました。敵は攻撃が当たった瞬間に倒れ、討伐数・ウェーブ・敵HPバーは画面で実際に倒れた敵を基準に増えます。ボス戦・鎮圧列車・マトリックス・特殊依頼のHPバーも当たった瞬間だけ減ります。',
+            '［バトル］インプラント技術：AUTOをオフにすると技術ボタンで直接使います（バトルタブを見ている間のみ。ほかの画面・オフラインは自動と同じ）。',
+            'PVP・決闘：60秒の時間制限がなくなり、どちらかが倒れるまで戦います。60秒を過ぎると「過熱」— 再生・回復が止まり、与えるダメージが5秒ごとに増えます。予想勝率の表示はなくしました。',
+            '超越コアと星はサーバーが確認し、PVP対戦の判定にも星がそのまま入ります。',
+            'ライン › チーム任務の通知を画面右下（自動取引表示の上）に移しました。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.2.0 更新公告 — 超越、机甲外观、宠物强化、矩阵每周奖励',
+      summary: '军火商 Lv50 开放为装备栏升星的超越。新增机甲外观 30 种与套装 5 种、宠物强化、矩阵每周排名奖励，并让战斗画面与数值对齐。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '超越：军火商达到 Lv50（最高等级）后，军火商画面「装备」下方开放超越并显示超越指南。为装备栏升星至 ★10，提升该栏起源装备的攻击 · HP · 防御（每星 ×1.25）。',
+            '材料超越核心可通过出售起源装备获得（含批量出售 · 自动抽取出售），每件 1 个。星级留在栏位而非装备上，换上更好的起源装备也照样生效。等待时间 ★1 为 6 小时 ~ ★10 为 72 小时，不会失败。',
+            '调色板工坊 › 图鉴 › 机甲：5 套巨型机器人风格框架装甲（30 种外观）。每格用图纸碎片 800 + 名声 400 解锁，凑齐五格可获得机甲套装（74~78）效果和专属头像。',
+            '宠物强化：奇点及以上宠物可用食粮和名声强化 +1、+2 …（最高 5 × (等级 + 1)）。每级副属性 +8% · 宠物攻击 +3%。',
+            '矩阵攻击：新增每周排名奖励。周一 09:00 确定排名，在矩阵画面领取（第 1 名 = 我的最高阶段首次击破奖励 × 10 + 点券 100）。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '［战斗］画面与数值已对齐。敌人在你的攻击命中瞬间倒下，击杀数 · 波次 · 敌人血条按画面中实际倒下的敌人计算。首领战 · 镇压列车 · 矩阵 · 特殊委托的血条也只在命中时减少。',
+            '［战斗］植入体技能：关闭 AUTO 后用技能按钮手动使用（仅在查看战斗页签时；其他画面 · 离线与自动相同）。',
+            'PVP · 决斗：取消 60 秒时间限制，战斗持续到一方倒下。60 秒后进入「过热」——再生与回复停止，造成的伤害每 5 秒增加。不再显示预计胜率。',
+            '超越核心与星级由服务器核验，PVP 对战判定也会计入星级。',
+            '线路 › 小队任务提醒移到了画面右下角（自动抽取提示上方）。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'guide.html#g-unlock', label: { ko: '시작 가이드 · 초월', en: 'Starter guide · Transcend', ja: 'スタートガイド・超越', zh: '入门指南 · 超越' } },
+      { href: 'news.html#2026-12-07-v1-1-9', label: { ko: '1.1.9 업데이트 안내', en: '1.1.9 update', ja: '1.1.9 アップデート', zh: '1.1.9 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-07-v1-1-9',
     date: '2026-12-07',
     type: 'update',
