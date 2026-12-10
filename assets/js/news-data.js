@@ -28,6 +28,164 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-09-v1-2-2',
+    date: '2026-12-09',
+    type: 'update',
+    status: 'pending',
+    version: '1.2.2',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.2.2 업데이트 안내 — PVP 리그, 유전자 변이 · 한계돌파, 도감 25벌, 스킬트리 21층',
+      summary: 'PVP 리그 6단계가 열리고, 펫 브리더 · 리퍼메딕 최고 레벨에서 ★을 올리는 유전자 변이 · 한계돌파가 생깁니다. 도감에는 메카닉 · 네테루 · 폴리스 25벌이 추가됩니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            'PVP 리그: 스트리트 키드 › 러너 › 픽서 › 에이펙스 › 오버로드 › 아키텍트, 6단계입니다. 모두 스트리트 키드에서 시작하고 같은 리그끼리 순위를 겨룹니다.',
+            '리그는 매주 정산합니다. 상위 10%는 승급, 하위 10%는 강등되고, 보상은 리그에 따라 ×0.5~×3입니다. 크레딧은 에이펙스부터 받습니다.',
+            '펫 유전자 변이 · 임플란트 한계돌파: 펫 브리더 · 리퍼메딕이 최고 레벨일 때 명성 50,000으로 ★을 올립니다(★2까지). 펫 공격 ★1 ×5 · ★2 ×10, 임플란트 기술 효과 ★1 ×2 · ★2 ×3.',
+            '파레트 빌더 › 도감: 메카닉 10벌(모두 15벌), 이집트 신 「네테루」 10벌, 그리스 도시 「폴리스」 5벌이 추가되었습니다(외형 150종, 세트 79~103번). 한 칸에 도면 조각 800 + 명성 400으로 해금합니다.',
+            '스킬트리: 모든 계열이 21층으로 깊어졌습니다(19~21층 추가).',
+            '에드온 › 파레트 빌더 카드에 「신규 도면」이 표시되고, 도감의 새 외형에는 NEW가 붙습니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '시작할 때 닉네임을 꼭 정해야 합니다(2~12자). 예전에 비워 둔 「무명」 계정은 닉네임 정하기 창이 뜹니다. 무료이고 변경 횟수에 들어가지 않습니다.',
+            '전체 채팅은 계정 Lv10(라인이 열릴 때)부터 쓸 수 있습니다. 이미 라인을 쓰던 계정은 그대로 씁니다.',
+            '무음 모드에서도 배경음악이 나옵니다. iPhone은 효과음도 함께 나오며, 프로필 › 효과음에서 끌 수 있습니다.',
+            '특수 의뢰가 더 어려워졌습니다(Lv11~30 ×1.2, Lv31~60 ×1.13).',
+            '특수 의뢰 보상은 높은 레벨에서 완만하게 늘어납니다(크롬 · 식량 Lv60부터, 코인 · 명성 Lv130부터). 메트릭스 · 팀 임무 · 토큰 상점도 함께 바뀌고, 칩 보상은 그대로입니다.',
+            '도면 조각 교환소가 없어졌습니다.',
+          ],
+        },
+        {
+          title: '알아둘 것',
+          items: [
+            '유전자 변이 · 한계돌파를 하면 지금 가진 펫 · 임플란트는 사라지고 돌려받지 않습니다. 상점은 ★1 Lv1부터 다시 올립니다.',
+            '리그 정산은 매주 월요일입니다. 처음 정산 전까지는 모두 스트리트 키드 보상(×0.5, 크레딧 없음)입니다.',
+            '스킬트리 19~21층, 유전자 변이 · 한계돌파, 새 도감은 1.2.2 앱에서 열립니다. 스토어에서 앱을 업데이트해 주세요.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.2.2 update — PVP Leagues, Gene Mutation · Limit Break, 25 Collection sets, Skill Tree 21 tiers',
+      summary: 'Six PVP Leagues open, and Gene Mutation · Limit Break let you raise ★ at max Pet Breeder or Ripper Medic level. The Collection adds 25 Mechanic, Neteru and Polis sets.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'PVP Leagues: six leagues, Street Kid › Runner › Fixer › Apex › Overlord › Architect. Everyone starts in Street Kid and ranks against players in the same league.',
+            'Leagues settle every week. The top 10% move up, the bottom 10% move down, and rewards range from ×0.5 to ×3 by league. Credits start at Apex.',
+            'Pet Gene Mutation · Implant Limit Break: at max Pet Breeder or Ripper Medic level, spend 50,000 Fame to raise ★ (up to ★2). Pet attack ★1 ×5 · ★2 ×10; implant skill effect ★1 ×2 · ★2 ×3.',
+            'Palette Builder › Collection: 10 Mechanic frames (15 in total), 10 Egyptian god "Neteru" sets and 5 Greek city "Polis" sets (150 looks, sets 79–103). Each slot unlocks for 800 Blueprint shards + 400 Fame.',
+            'Skill Tree: every branch now goes 21 tiers deep (tiers 19–21 added).',
+            'The Palette Builder card in Add-ons shows "New blueprints", and new looks in the Collection are marked NEW.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'You must set a nickname to start (2–12 characters). Accounts left as "Nameless" get a nickname window. It is free and does not count as a name change.',
+            'Global chat opens at account Lv10 (when Lines unlock). Accounts already using Lines keep it.',
+            'Background music plays in silent mode. On iPhone, sound effects play too; turn them off in Profile › Sound effects.',
+            'Special Jobs are harder (Lv11–30 ×1.2, Lv31–60 ×1.13).',
+            'Special Job rewards grow more gradually at high levels (Chrome · Food from Lv60, Coins · Fame from Lv130). Matrix, Team Missions and the Token Shop follow; Chip rewards stay the same.',
+            'The Blueprint shard exchange has been removed.',
+          ],
+        },
+        {
+          title: 'Good to know',
+          items: [
+            'Gene Mutation and Limit Break remove the pets or implants you own, with no refund. The shop starts again from ★1 Lv1.',
+            'Leagues settle every Monday. Until the first settlement, everyone gets Street Kid rewards (×0.5, no Credits).',
+            'Skill Tree tiers 19–21, Gene Mutation · Limit Break and the new Collection need app 1.2.2. Please update the app from the store.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.2.2 アップデートのお知らせ — PVPリーグ、遺伝子変異・限界突破、図鑑25着、スキルツリー21層',
+      summary: 'PVPリーグ6段階が始まり、ペットブリーダー・リッパーメディックの最大レベルで★を上げる遺伝子変異・限界突破が加わります。図鑑にはメカニック・ネテル・ポリスの25着が追加されます。',
+      sections: [
+        {
+          title: '新しく加わったもの',
+          items: [
+            'PVPリーグ：ストリートキッド › ランナー › フィクサー › エイペックス › オーバーロード › アーキテクトの6段階です。全員ストリートキッドから始まり、同じリーグ同士で順位を競います。',
+            'リーグは毎週精算します。上位10%は昇格、下位10%は降格し、報酬はリーグに応じて×0.5〜×3です。クレジットはエイペックスから受け取れます。',
+            'ペット遺伝子変異・インプラント限界突破：ペットブリーダー・リッパーメディックが最大レベルのとき、名声50,000で★を上げます（★2まで）。ペット攻撃 ★1 ×5・★2 ×10、インプラント技術効果 ★1 ×2・★2 ×3。',
+            'パレットビルダー › 図鑑：メカニック10着（合計15着）、エジプトの神「ネテル」10着、ギリシャ都市「ポリス」5着が追加されました（外見150種、セット79〜103番）。1枠ごとに設計図の欠片800 + 名声400で解放します。',
+            'スキルツリー：すべての系統が21層まで深くなりました（19〜21層を追加）。',
+            'アドオンのパレットビルダーカードに「新しい設計図」が表示され、図鑑の新しい外見にはNEWが付きます。',
+          ],
+        },
+        {
+          title: '変わったもの',
+          items: [
+            '開始時にニックネームの入力が必要です（2〜12文字）。以前空欄にした「無名」アカウントにはニックネーム設定ウィンドウが表示されます。無料で、変更回数には数えません。',
+            '全体チャットはアカウントLv10（ラインの解放時）から使えます。すでにラインを使っていたアカウントはそのまま使えます。',
+            'マナーモードでもBGMが流れます。iPhoneでは効果音も鳴るので、プロフィール › 効果音でオフにできます。',
+            '特殊依頼が難しくなりました（Lv11〜30 ×1.2、Lv31〜60 ×1.13）。',
+            '特殊依頼の報酬は高レベルでゆるやかに増えます（クローム・食料はLv60から、コイン・名声はLv130から）。マトリックス・チーム任務・トークンショップも同様に変わり、チップ報酬はそのままです。',
+            '設計図の欠片交換所はなくなりました。',
+          ],
+        },
+        {
+          title: 'ご注意',
+          items: [
+            '遺伝子変異・限界突破を行うと、所持中のペット・インプラントはなくなり、返還されません。ショップは★1 Lv1から上げ直します。',
+            'リーグの精算は毎週月曜日です。最初の精算までは全員ストリートキッドの報酬（×0.5、クレジットなし）です。',
+            'スキルツリー19〜21層、遺伝子変異・限界突破、新しい図鑑は1.2.2アプリで利用できます。ストアからアプリを更新してください。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.2.2 更新公告 — PVP 联赛、基因变异 · 极限突破、图鉴 25 套、技能树 21 层',
+      summary: 'PVP 联赛 6 级开放，宠物饲养员 · 义体医生达到最高等级后可通过基因变异 · 极限突破提升 ★。图鉴新增机甲 · 众神 · 城邦共 25 套。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            'PVP 联赛：街头小子 › 跑者 › 掮客 › 顶点 › 霸主 › 架构师，共 6 级。所有人从街头小子开始，与同联赛玩家争夺排名。',
+            '联赛每周结算。前 10% 晋级，后 10% 降级，奖励按联赛为 ×0.5~×3。从顶点联赛起可获得点券。',
+            '宠物基因变异 · 植入体极限突破：宠物饲养员 · 义体医生达到最高等级时，用 50,000 名声提升 ★（最高 ★2）。宠物攻击 ★1 ×5 · ★2 ×10，植入体技能效果 ★1 ×2 · ★2 ×3。',
+            '调色板工坊 › 图鉴：新增机甲 10 套（共 15 套）、埃及诸神「众神」10 套、希腊城邦「城邦」5 套（150 种外观，套装 79~103 号）。每格用图纸碎片 800 + 名声 400 解锁。',
+            '技能树：所有分支加深到 21 层（新增 19~21 层）。',
+            '扩展页面的调色板工坊卡片会显示「新图纸」，图鉴中的新外观会标上 NEW。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '开始游戏时必须设置昵称（2~12 个字）。以前留空成为「无名」的账号会弹出设置昵称窗口，免费且不计入改名次数。',
+            '全服聊天从账号 Lv10（线路解锁时）开放。已在使用线路的账号保持不变。',
+            '静音模式下也会播放背景音乐。iPhone 也会播放音效，可在资料 › 音效中关闭。',
+            '特殊委托难度提高（Lv11~30 ×1.2，Lv31~60 ×1.13）。',
+            '特殊委托奖励在高等级平缓增长（铬 · 食粮从 Lv60 起，金币 · 名声从 Lv130 起）。矩阵 · 小队任务 · 代币商店随之调整，芯片奖励不变。',
+            '图纸碎片兑换所已移除。',
+          ],
+        },
+        {
+          title: '注意事项',
+          items: [
+            '进行基因变异 · 极限突破后，现有的宠物 · 植入体会消失且不予退还。商店从 ★1 Lv1 重新提升。',
+            '联赛每周一结算。首次结算前，所有人领取街头小子奖励（×0.5，无点券）。',
+            '技能树 19~21 层、基因变异 · 极限突破和新图鉴需要 1.2.2 版应用。请在商店更新应用。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'guide.html', label: { ko: '시작 가이드', en: 'Starter guide', ja: 'スタートガイド', zh: '入门指南' } },
+      { href: 'news.html#2026-12-08-v1-2-1', label: { ko: '1.2.1 업데이트 안내', en: '1.2.1 update', ja: '1.2.1 アップデート', zh: '1.2.1 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-08-v1-2-1',
     date: '2026-12-08',
     type: 'update',
