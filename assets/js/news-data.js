@@ -28,6 +28,192 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-11-v1-2-3',
+    date: '2026-12-11',
+    type: 'update',
+    status: 'pending',
+    version: '1.2.3',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.2.3 업데이트 안내 — 도감 조선 5벌, 세트 발견 보상, 팀 임무 혼자 수행, 하드 모드 완화',
+      summary: '파레트 빌더 도감에 조선 5벌이 추가되고, 발견한 세트마다 보상을 받습니다. 팀 임무는 혼자 바로 수행할 수 있고 실패하면 횟수를 돌려받습니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '파레트 빌더 › 도감 › 조선: 내금위 · 착호갑사 · 별파진 · 중앙군 · 다모 5벌(외형 30종, 세트 104~108번)이 추가되었습니다. 한 칸에 도면 조각 800 + 명성 400으로 해금합니다.',
+            '세트 발견 보상: 파레트 빌더 › 세트에서 발견한 세트마다 한 번 받습니다(이미 발견한 세트 포함). 일반 세트(1~70번)는 크레딧 5 · 명성 100, 도감 계열 세트(71~108번)는 크레딧 50 · 크롬 1,000 · 식량 1,000. [발견 보상 모두 받기]로 한 번에 받을 수 있습니다.',
+            '라인 › 팀 임무: [혼자 수행]을 누르면 모집 없이 바로 내 전투력으로 판정합니다.',
+            '특수 의뢰를 소탕하면 「소탕 완료」 창이 뜹니다. 광고를 보면 보상을 3배로 받습니다(광고 제거 구매자는 [3배 받기]).',
+            '프로필에 장착한 펫 · 임플란트(★ 표시)와 PVP 리그가 나옵니다. 라인 › 승무원에서 줄을 누르면 그 승무원의 프로필이 열립니다.',
+            'PVP 리그 순위에서 승격권은 초록, 강등권은 주황으로 표시되고, 「▲ 여기까지 승격」 · 「▼ 여기부터 강등」 선이 그어집니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '하드 모드: 적이 하드 첫 60스테이지(3구역)에 걸쳐 서서히 강해지고, 처치 코인이 늘었습니다. 하드로 넘어가도 분당 코인이 크게 떨어지지 않습니다.',
+            '팀 임무: 하루 2번에는 모집 중 · 성공한 임무만 셉니다. 실패하면 횟수를 돌려받아 다른 칸에 도전할 수 있습니다(실패한 칸은 다시 올릴 수 없음). 모집에 아무도 오지 않아도 취소되지 않고 내 전투력으로 판정합니다.',
+            '임플란트 일괄 판매: 장착 중인 임플란트보다 등급이 높은 것은 팔지 않고 남깁니다.',
+            '★ 상점 비용(유전자 변이 · 한계돌파 뒤): 펫 브리더 · 리퍼메딕 최고 레벨 비용(770)부터 시작해 천천히 오르고, ★2는 1.5배입니다. 다음 뽑기부터 적용됩니다.',
+            '에드온 순서: 무기상 › 임플란트 › 펫 › 파레트 빌더 › 스킬트리.',
+            '파레트 빌더 › 도감: 칩이 「부위」 줄과 「도감 계열」 줄(크리스마스 · 메카닉 · 네테루 · 폴리스 · 조선)로 나뉘었습니다.',
+            '유전자 변이 · 한계돌파 패널은 펫 브리더 · 리퍼메딕 정보 아래로 옮겨졌습니다. 메트릭스 공격 · 진압열차 · 팀 임무 · 도감의 긴 설명은 메뉴 가이드(?)로 옮겼습니다.',
+            '상점: [구매 복원]과 결제 안내가 화면 맨 아래로 옮겨졌습니다.',
+          ],
+        },
+        {
+          title: '고친 것',
+          items: [
+            '「팀 임무 결과」 알림을 눌러 라인에 들어가면 결과가 [확인] 없이 사라지던 문제. 이제 [확인]을 눌러야 토큰을 받고 알림이 사라집니다.',
+          ],
+        },
+        {
+          title: '알아둘 것',
+          items: [
+            'Android는 1.2.3.1, iOS는 1.2.3으로 올라갑니다. 내용은 같습니다.',
+            '팀 임무 실패 시 횟수 반환과 무응답 판정은 서버에서 바로 적용됩니다. [혼자 수행], 세트 발견 보상, 조선 도감은 새 앱에서 열립니다. 스토어에서 앱을 업데이트해 주세요.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.2.3 update — 5 Joseon suits, set discovery rewards, solo Team Missions, smoother Hard mode',
+      summary: 'The Palette Builder Collection adds 5 Joseon suits, and every set you discover now gives a reward. Team Missions can be run solo right away, and a failed mission gives your run back.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'Palette Builder › Collection › Joseon: 5 suits — Royal Guard, Tiger Hunter, Byeolpajin, Central Army and Damo (30 looks, sets 104–108). Each slot unlocks for 800 Blueprint shards + 400 Fame.',
+            'Set discovery rewards: claim once for each set you have discovered in Palette Builder › Sets (sets you already found count). Regular sets (1–70) give 5 Credits · 100 Fame; Collection series sets (71–108) give 50 Credits · 1,000 Chrome · 1,000 Food. [Claim all] takes them in one go.',
+            'Lines › Team Missions: [Go Solo] skips recruiting and resolves the mission right away with your own combat power.',
+            'Sweeping a Special Job opens a "Sweep Complete" window. Watch an ad to triple the reward (with ad removal, tap [Claim ×3]).',
+            'Profiles show equipped pets and implants (with ★) and your PVP league. In Lines › Crew, tap a member to open their profile.',
+            'PVP league rankings mark the promotion zone in green and the relegation zone in orange, with "▲ Promotion above" and "▼ Relegation below" lines.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Hard mode: enemies grow stronger gradually over the first 60 Hard stages (3 districts), and kills drop more coins. Coins per minute no longer crash when you enter Hard.',
+            'Team Missions: only recruiting and successful missions count toward the 2 a day. A failed mission gives your run back so you can try another slot (a failed slot cannot be posted again). If nobody joins, the mission is no longer cancelled; it resolves with your combat power.',
+            'Implant bulk sell keeps implants of a higher grade than the ones you have equipped.',
+            '★ shop costs (after Gene Mutation · Limit Break): they start from the max-level Pet Breeder · Ripper Medic cost (770) and rise slowly; ★2 costs 1.5×. The new price applies from your next pull.',
+            'Add-ons order: Arms Dealer › Implants › Pets › Palette Builder › Skill Tree.',
+            'Palette Builder › Collection: the chips are split into a "Parts" row and a "Series" row (Christmas · Mechanic · Neteru · Polis · Joseon).',
+            'The Gene Mutation · Limit Break panel moved below the Pet Breeder and Ripper Medic info. Long explanations on the Matrix Assault, Riot Train, Team Missions and Collection screens moved to the Menu guides (?).',
+            'Shop: [Restore Purchases] and the payment notes moved to the bottom of the screen.',
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            'Opening Lines from the "Team Mission result" alert made the result disappear without [Confirm]. Now you get the tokens and the alert clears only when you tap [Confirm].',
+          ],
+        },
+        {
+          title: 'Good to know',
+          items: [
+            'Android updates to 1.2.3.1 and iOS to 1.2.3. The content is the same.',
+            'Getting a run back after a failed Team Mission, and resolving missions nobody joined, apply on the server right away. [Go Solo], set discovery rewards and the Joseon Collection need the new app. Please update the app from the store.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.2.3 アップデートのお知らせ — 図鑑に朝鮮5着、セット発見報酬、チーム任務のひとり実行、ハードモード緩和',
+      summary: 'パレットビルダーの図鑑に朝鮮の5着が加わり、発見したセットごとに報酬を受け取れます。チーム任務はひとりですぐ実行でき、失敗すると回数が戻ります。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            'パレットビルダー › 図鑑 › 朝鮮：内禁衛・捉虎甲士・別破陣・中央軍・茶母の5着（外見30種、セット104〜108番）が追加されました。1枠ごとに設計図の欠片800 + 名声400で解放します。',
+            'セット発見報酬：パレットビルダー › セットで、発見したセットごとに1回受け取れます（すでに発見したセットも含む）。通常セット（1〜70番）はクレジット5・名声100、図鑑シリーズのセット（71〜108番）はクレジット50・クローム1,000・食料1,000。［発見報酬をすべて受け取る］でまとめて受け取れます。',
+            'ライン › チーム任務：［ひとりで実行］を押すと募集なしで、すぐ自分の戦闘力で判定します。',
+            '特殊依頼を掃討すると「掃討完了」ウィンドウが開きます。広告を見ると報酬が3倍になります（広告削除の購入者は［3倍で受け取る］）。',
+            'プロフィールに装備中のペット・インプラント（★表示）とPVPリーグが表示されます。ライン › 乗務員で行をタップすると、その乗務員のプロフィールが開きます。',
+            'PVPリーグの順位で、昇格圏は緑、降格圏はオレンジで表示され、「▲ ここまで昇格」・「▼ ここから降格」の線が引かれます。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            'ハードモード：敵はハードの最初の60ステージ（3区域）をかけて徐々に強くなり、撃破コインが増えました。ハードに進んでも1分あたりのコインが大きく下がりません。',
+            'チーム任務：1日2回には募集中・成功した任務だけを数えます。失敗すると回数が戻り、別の枠に挑戦できます（失敗した枠は再び出せません）。誰も参加しなくてもキャンセルされず、自分の戦闘力で判定します。',
+            'インプラントの一括売却：装着中のインプラントより等級が高いものは売らずに残します。',
+            '★ショップの費用（遺伝子変異・限界突破の後）：ペットブリーダー・リッパーメディックの最大レベルの費用（770）から始まってゆるやかに上がり、★2は1.5倍です。次のガチャから適用されます。',
+            'アドオンの順番：武器商 › インプラント › ペット › パレットビルダー › スキルツリー。',
+            'パレットビルダー › 図鑑：チップが「部位」の行と「図鑑シリーズ」の行（クリスマス・メカニック・ネテル・ポリス・朝鮮）に分かれました。',
+            '遺伝子変異・限界突破のパネルはペットブリーダー・リッパーメディックの情報の下に移りました。マトリックス攻撃・鎮圧列車・チーム任務・図鑑の長い説明はメニューガイド（?）に移しました。',
+            'ショップ：［購入の復元］と決済の案内が画面のいちばん下に移りました。',
+          ],
+        },
+        {
+          title: '修正',
+          items: [
+            '「チーム任務の結果」通知からラインに入ると、結果が［確認］なしで消えていた問題。［確認］を押したときにトークンを受け取り、通知が消えるようになりました。',
+          ],
+        },
+        {
+          title: 'ご注意',
+          items: [
+            'Androidは1.2.3.1、iOSは1.2.3に更新されます。内容は同じです。',
+            'チーム任務失敗時の回数の返却と、誰も参加しない任務の判定はサーバーですぐに適用されます。［ひとりで実行］、セット発見報酬、朝鮮の図鑑は新しいアプリで利用できます。ストアからアプリを更新してください。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.2.3 更新公告 — 图鉴朝鲜 5 套、套装发现奖励、小队任务独自执行、困难模式平缓化',
+      summary: '调色板工坊图鉴新增朝鲜 5 套，每个已发现的套装都可领取奖励。小队任务可以独自直接执行，失败时返还次数。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '调色板工坊 › 图鉴 › 朝鲜：新增内禁卫 · 捉虎甲士 · 别破阵 · 中央军 · 茶母 5 套（30 种外观，套装 104~108 号）。每格用图纸碎片 800 + 名声 400 解锁。',
+            '套装发现奖励：在调色板工坊 › 套装中，每个已发现的套装可领取一次（包括已发现的套装）。普通套装（1~70 号）为点券 5 · 名声 100，图鉴系列套装（71~108 号）为点券 50 · 铬 1,000 · 食粮 1,000。可用［全部领取发现奖励］一次领取。',
+            '线路 › 小队任务：点击［独自执行］，无需招募，立即按自己的战力判定。',
+            '扫荡特殊委托后会弹出「扫荡完成」窗口。看广告可领取 3 倍奖励（已购买去除广告的玩家点击［领取 3 倍］）。',
+            '资料中会显示已装备的宠物 · 植入体（带 ★）和 PVP 联赛。在线路 › 乘务员中点击某一行，可打开该乘务员的资料。',
+            'PVP 联赛排名中，晋级区显示为绿色，降级区显示为橙色，并画出「▲ 以上晋级」·「▼ 以下降级」分隔线。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '困难模式：敌人在困难模式前 60 关（3 个区域）内逐渐变强，击杀金币增加。进入困难模式后每分钟金币不再大幅下降。',
+            '小队任务：每天 2 次只计算招募中 · 成功的任务。失败会返还次数，可以挑战其他格子（失败的格子不能再次发布）。即使无人加入也不会取消，而是按自己的战力判定。',
+            '植入体批量出售：比已装备植入体等级更高的植入体不会出售，予以保留。',
+            '★ 商店费用（基因变异 · 极限突破之后）：从宠物饲养员 · 义体医生满级费用（770）起算并缓慢上涨，★2 为 1.5 倍。从下一次抽取开始适用。',
+            '扩展顺序：军火商 › 植入体 › 宠物 › 调色板工坊 › 技能树。',
+            '调色板工坊 › 图鉴：筛选标签分为「部位」一行和「图鉴系列」一行（圣诞 · 机甲 · 众神 · 城邦 · 朝鲜）。',
+            '基因变异 · 极限突破面板移到宠物饲养员 · 义体医生信息下方。矩阵攻击 · 镇压列车 · 小队任务 · 图鉴的长说明移到了菜单指南（?）。',
+            '商店：［恢复购买］和付款说明移到了画面最下方。',
+          ],
+        },
+        {
+          title: '修复',
+          items: [
+            '点击「小队任务结果」通知进入线路后，结果未经［确认］就消失的问题。现在点击［确认］后才会获得代币，通知也随之消失。',
+          ],
+        },
+        {
+          title: '注意事项',
+          items: [
+            'Android 更新为 1.2.3.1，iOS 更新为 1.2.3，内容相同。',
+            '小队任务失败返还次数以及无人加入任务的判定会在服务器立即生效。［独自执行］、套装发现奖励和朝鲜图鉴需要新版应用。请在商店更新应用。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'guide.html', label: { ko: '시작 가이드', en: 'Starter guide', ja: 'スタートガイド', zh: '入门指南' } },
+      { href: 'news.html#2026-12-09-v1-2-2', label: { ko: '1.2.2 업데이트 안내', en: '1.2.2 update', ja: '1.2.2 アップデート', zh: '1.2.2 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-09-v1-2-2',
     date: '2026-12-09',
     type: 'update',
@@ -111,7 +297,7 @@ window.NS_NEWS = [
       summary: 'PVPリーグ6段階が始まり、ペットブリーダー・リッパーメディックの最大レベルで★を上げる遺伝子変異・限界突破が加わります。図鑑にはメカニック・ネテル・ポリスの25着が追加されます。',
       sections: [
         {
-          title: '新しく加わったもの',
+          title: '新しい内容',
           items: [
             'PVPリーグ：ストリートキッド › ランナー › フィクサー › エイペックス › オーバーロード › アーキテクトの6段階です。全員ストリートキッドから始まり、同じリーグ同士で順位を競います。',
             'リーグは毎週精算します。上位10%は昇格、下位10%は降格し、報酬はリーグに応じて×0.5〜×3です。クレジットはエイペックスから受け取れます。',
@@ -122,7 +308,7 @@ window.NS_NEWS = [
           ],
         },
         {
-          title: '変わったもの',
+          title: '変更点',
           items: [
             '開始時にニックネームの入力が必要です（2〜12文字）。以前空欄にした「無名」アカウントにはニックネーム設定ウィンドウが表示されます。無料で、変更回数には数えません。',
             '全体チャットはアカウントLv10（ラインの解放時）から使えます。すでにラインを使っていたアカウントはそのまま使えます。',
