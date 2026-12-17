@@ -703,3 +703,180 @@ html:lang(en) body { word-break: normal; }
 /* 78 sets: keep the list in a scrolling panel so the page stays short */
 .sets { max-height: 780px; overflow-y: auto; padding-right: 6px; overscroll-behavior: contain; scrollbar-color: var(--line) transparent; }
 @media (max-width: 640px) { .sets { max-height: 620px; } }
+
+/* ══ 1.2.4 게임 UI 층 ══════════════════════════════════════════
+   게임 1.2.4의 PixelLab 44 · 45장 그림(assets/img/ui)을 9-slice(border-image)로 씌운다.
+   게임과 같이 원본 1픽셀 = 2px. 틀 그림이 바탕까지 그리므로(fill) 바탕색은 지운다. */
+:root {
+  --f-panel: url("../img/ui/ui_frame_panel.png") 16 fill / 32px stretch;
+  --f-accent: url("../img/ui/ui_frame_accent.png") 16 fill / 32px stretch;
+  --f-key: url("../img/ui/ui_key.png") 3 6 5 6 fill / 6px 12px 10px 12px stretch;
+  --f-key-on: url("../img/ui/ui_key_on.png") 3 6 5 6 fill / 6px 12px 10px 12px stretch;
+}
+
+/* 상단 바: 게임 HUD처럼 청록 1px 선 */
+.bar { border-bottom: 1px solid var(--cyan); }
+
+/* ── 금속 틀 카드 ───────────────── */
+.panel, .feature, .steps li, .set, .tour, .firststeps li, .loop li, .more a, .news-side a, .store, .tracks li,
+.money div, .ladder div, .gradebar div, .line-band, .studio-band, .g-cell .box, .records div, .daily label,
+.nitem, .latest, .langs nav, .callout {
+  background: none; border: 12px solid transparent; border-image: var(--f-panel); image-rendering: pixelated;
+}
+.panel.cut, .studio-band.cut, .ending.cut { clip-path: none; }
+/* 강조 틀(노랑 · 주황): 지금 받기, 맨 위 공지, 링크 카드에 올렸을 때 */
+.callout.download, .nitem:first-child, .more a:hover, .news-side a:hover, .set:hover, .set:focus-visible { border-image: var(--f-accent); border-color: transparent; }
+
+.panel { padding: 14px; }
+.races3 .panel { padding: 2px 8px 2px 0; }
+.feature { position: relative; padding: 16px 12px 8px; }
+/* 게임 카드의 색 막대: 틀 안쪽 위 3px */
+.feature::after, .ladder div::after, .gradebar div::after {
+  content: ""; position: absolute; left: 2px; right: 2px; top: 0; height: 3px; background: var(--fc, var(--g, var(--cyan)));
+}
+.ladder div, .gradebar div { position: relative; border-top-width: 12px; }
+.ladder div { padding: 10px 2px 4px; }
+.gradebar div { padding: 8px 0 2px; }
+.steps li { padding: 12px 12px 10px; }
+.set { padding: 4px; }
+.tour { padding: 0; }
+.tour div { padding: 12px 6px 6px; }
+.firststeps li { padding: 6px 8px; }
+.loop li { padding: 6px 8px 6px 4px; }
+.loop li:not(:last-child)::after { right: -19px; }
+.more a, .news-side a { padding: 8px; }
+.more a:hover, .news-side a:hover { color: var(--text); }
+.store { padding: 6px; }
+.tracks li { padding: 6px 8px; }
+.money div { padding: 6px 2px; }
+.line-band { padding: 18px; }
+.studio-band { padding: 28px; }
+.g-cell .box { padding: 2px; }
+.records div { padding: 8px; }
+.daily label { padding: 2px 6px; }
+.langs nav { padding: 2px; border-color: transparent; }
+.callout { position: relative; padding: 14px 18px 14px 27px; }
+.callout::before { content: ""; position: absolute; left: 2px; top: 2px; bottom: 2px; width: 3px; background: var(--yellow); }
+.callout.download { padding: 14px 18px; }
+.callout.download::before { display: none; }
+
+/* 공지: 한 줄씩 금속 카드로 */
+#news-list { border-top: 0; display: grid; gap: 10px; }
+.nitem summary { padding: 8px 6px; }
+.nbody { padding-bottom: 14px; }
+.latest { padding: 0 8px 2px; margin-top: 48px; }
+.latest li:last-child a { border-bottom: 0; }
+
+/* 외형 실험실: 고른 칸 틀(노란 꺾쇠) · 조작 줄은 콘솔 */
+.stage { border: 12px solid transparent; border-image: url("../img/ui/ui_slot_on.png") 6 / 12px stretch; padding: 6px; }
+.ctl-row, .cur-table, .spec { background: none; border-style: solid; border-color: transparent; border-width: 10px 6px 6px 10px; border-image: url("../img/ui/ui_plate.png") 10 fill / 20px stretch; image-rendering: pixelated; }
+.ctl-row { padding: 4px 8px; }
+.cur-table, .spec { border-collapse: separate; border-spacing: 0; }
+.cur-table thead th, .spec th { background: rgba(10, 19, 22, .55); }
+.cur-table tr:last-child td, .spec tr:last-child td { border-bottom: 0; }
+
+/* 첫 화면 영상: 게임 상단 HUD 틀 */
+.screen { border: 6px solid transparent; border-width: 6px 6px 10px; border-image: url("../img/ui/ui_hud_top.png") 3 3 5 3 fill / 6px 6px 10px 6px stretch; image-rendering: pixelated; }
+
+/* ── 버튼 ───────────────── */
+.btn {
+  clip-path: none; background: none; box-shadow: none; color: var(--bg);
+  border-style: solid; border-color: transparent; border-width: 8px 6px 10px;
+  border-image: url("../img/ui/ui_btn_primary.png") 8 fill / 16px stretch; image-rendering: pixelated;
+  padding-left: 16px; padding-right: 16px;
+}
+.btn:hover { background: none; color: var(--bg); filter: brightness(1.08); }
+.btn:active { transform: translateY(2px); }
+.btn.ghost { border-image: url("../img/ui/ui_btn_info_outline.png") 8 fill / 16px stretch; color: var(--cyan); box-shadow: none; }
+.btn.ghost:hover { border-image: url("../img/ui/ui_btn_outline.png") 8 fill / 16px stretch; color: var(--yellow); filter: none; }
+.btn.no-link { border-image: var(--f-key); color: var(--text); box-shadow: none; filter: none; transform: none; }
+.nlinks .btn { min-height: 44px; }
+
+/* ── 분류 키 (게임 도감 · 에드온 분류 키) ───────────────── */
+.seg button, #news-filter button, .af-bar button, .daily-ctl button, .screen-ctl button, .var-btn, .langs summary, .pagelinks a {
+  background: none; box-shadow: none; color: var(--text);
+  border-style: solid; border-color: transparent; border-width: 4px 4px 8px; border-image: var(--f-key); image-rendering: pixelated;
+}
+.seg button:hover, #news-filter button:hover, .af-bar button:hover, .daily-ctl button:hover, .screen-ctl button:hover, .var-btn:hover:not(:disabled),
+.langs summary:hover, .langs[open] summary, .pagelinks a:hover { color: var(--yellow); border-color: transparent; }
+.seg button[aria-pressed="true"], #news-filter button[aria-pressed="true"], .af-bar button[aria-selected="true"], .pagelinks a[aria-current="page"] {
+  border-image: var(--f-key-on); color: var(--bg); background: none;
+}
+#news-filter button[aria-pressed="true"] span { color: var(--bg); }
+.seg { border: 0; gap: 4px; }
+.seg button { height: 38px; }
+.pagelinks a { height: 36px; color: var(--yellow); }
+.pagelinks a.get { border-image: url("../img/ui/ui_btn_info.png") 8 fill / 12px stretch; color: var(--bg); background: none; border-width: 5px 5px 7px; }
+.pagelinks a.get:hover { border-image: url("../img/ui/ui_btn_primary.png") 8 fill / 12px stretch; color: var(--bg); background: none; }
+.screen-ctl button { width: 44px; height: 42px; padding: 0; }
+.langs summary { height: 36px; }
+/* 상인 단계 썸네일: 고른 것은 게임 아바타 틀(노란 꺾쇠) */
+.merchant .levels button { border: 4px solid transparent; }
+.merchant .levels button[aria-pressed="true"] { border-image: url("../img/ui/ui_avatar.png") 8 / 16px stretch; image-rendering: pixelated; }
+
+/* ── 칩 (게임 Chip: 깎은 모서리 마스크를 색으로) ───────────────── */
+.tag, .nt, .nv, .ns, .np {
+  background: none; border: 2px solid transparent; padding: 3px 6px;
+  border-image: url("../img/ui/ui_chip_line.png") 4 fill / 8px stretch; image-rendering: pixelated;
+}
+.tag { color: var(--dim); }
+.tag.soon { border-image-source: url("../img/ui/ui_chip_yellow.png"); color: var(--yellow); }
+.nt-update { border-image-source: url("../img/ui/ui_chip_fill_cyan.png"); color: var(--bg); background: none; }
+.nt-notice { border-image-source: url("../img/ui/ui_chip_fill_text.png"); color: var(--bg); background: none; }
+.nt-event { border-image-source: url("../img/ui/ui_chip_fill_pink.png"); color: var(--bg); background: none; }
+.nt-maint { border-image-source: url("../img/ui/ui_chip_fill_orange.png"); color: var(--bg); background: none; }
+.nv { border-image-source: url("../img/ui/ui_chip_dim.png"); }
+.ns-live { border-image-source: url("../img/ui/ui_chip_green.png"); }
+.ns-pending { border-image-source: url("../img/ui/ui_chip_yellow.png"); }
+.ns-open { border-image-source: url("../img/ui/ui_chip_pink.png"); }
+.gch > h2 .gno { background: none; border: 2px solid transparent; border-image: url("../img/ui/ui_chip_fill_cyan.png") 4 fill / 8px stretch; image-rendering: pixelated; padding: 4px 6px; }
+
+/* ── 구역 제목: 이름표 + 홈 줄 (게임 SectionHeader) ───────────────── */
+.subhead { display: flex; align-items: center; gap: 0; }
+.subhead .nameplate, .latest-head h2 {
+  display: inline-flex; align-items: center; min-height: 40px; max-width: 80%;
+  border-style: solid; border-color: transparent; border-width: 8px 20px 8px 12px;
+  border-image: url("../img/ui/ui_header_tag.png") 5 10 4 6 fill / 10px 20px 8px 12px stretch; image-rendering: pixelated;
+}
+.subhead .nameplate { font-size: 20px; line-height: 1.25; }
+.subhead::after {
+  content: ""; flex: 1; min-width: 24px; height: 12px;
+  border-style: solid; border-color: transparent; border-width: 0 12px 0 4px;
+  border-image: url("../img/ui/ui_header_rule.png") 0 6 0 2 fill / 0 12px 0 4px stretch; image-rendering: pixelated;
+}
+.latest-head h2 { min-height: 34px; }
+
+/* ── 하단 메뉴 다섯 개: 게임 아이콘 탭바 ───────────────── */
+.tabs5 { border: 12px solid transparent; border-image: url("../img/ui/ui_tabbar.png") 12 fill / 24px stretch; image-rendering: pixelated; padding: 2px; }
+.tabs5 div { border-right: 1px solid var(--line); padding: 12px 14px 8px; }
+.tabs5 b { display: flex; align-items: center; gap: 8px; }
+.tabs5 b::before { content: ""; width: 32px; height: 32px; flex: none; background: center / 32px 32px no-repeat; image-rendering: pixelated; }
+.tabs5 div:nth-child(1) b::before { background-image: url("../img/ui/icon_tab_battle.png"); }
+.tabs5 div:nth-child(2) b::before { background-image: url("../img/ui/icon_tab_requests.png"); }
+.tabs5 div:nth-child(3) b::before { background-image: url("../img/ui/icon_tab_addon.png"); }
+.tabs5 div:nth-child(4) b::before { background-image: url("../img/ui/icon_tab_online.png"); }
+.tabs5 div:nth-child(5) b::before { background-image: url("../img/ui/icon_tab_shop.png"); }
+
+/* ── 메뉴 배경 띠 (가이드 · 공지 머리): 게임 화면 머리 그림을 틀 창으로 ───────────────── */
+.sub-hero.band { position: relative; }
+.sub-hero.band .wrap { position: relative; }
+.sub-hero.band .wrap::before {
+  content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 264px; z-index: -1;
+  border: 12px solid transparent; border-image: url("../img/ui/ui_frame_panel.png") 6 / 12px stretch; image-rendering: pixelated;
+  background: var(--band) center var(--band-y, 0) / 240px auto no-repeat, var(--surface);
+  background-origin: padding-box; background-clip: padding-box;
+}
+.sub-hero.band .wrap > * { position: relative; }
+.sub-hero.band .wrap > :is(h1, .lead, .board-title, .drone, .basis, .board-note) { max-width: calc(100% - 300px); }
+.band-requests { --band: url("../img/ui/bg_requests.png"); --band-y: -24px; }
+.band-online { --band: url("../img/ui/bg_online.png"); --band-y: -150px; }
+.sub-hero.band { isolation: isolate; }
+@media (max-width: 860px) {
+  .sub-hero.band .wrap::before { display: none; }
+  .sub-hero.band .wrap > :is(h1, .lead, .board-title, .drone, .basis, .board-note) { max-width: none; }
+}
+@media (max-width: 640px) {
+  .tabs5 div { border-right: 0; border-bottom: 1px solid var(--line); }
+  .tabs5 div:last-child { border-bottom: 0; }
+  .subhead .nameplate { font-size: 17px; }
+}
