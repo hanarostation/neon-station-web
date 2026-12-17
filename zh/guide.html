@@ -44,7 +44,7 @@
   <section class="sub-hero">
     <div class="wrap">
       <div class="signal" aria-hidden="true"><i></i><i></i><i></i></div>
-      <p class="basis" style="margin-top:18px">写给第一次下车的乘客 · 以应用 1.2.3 为准 · 2026 年 12 月 11 日更新</p>
+      <p class="basis" style="margin-top:18px">写给第一次下车的乘客 · 以应用 1.2.4 为准 · 2026 年 12 月 17 日更新</p>
       <h1>入门指南</h1>
       <p class="lead">Neon Station 是一款开着就会让角色自动战斗的放置 RPG。每天看几分钟就够了。读完这一页，就知道第一天该做什么、什么时候开放什么。</p>
       <div class="drone">
@@ -197,14 +197,14 @@
           <li><label><input type="checkbox" data-k="line"><img class="px" src="../assets/img/line-art/line_emblem_tide.png" alt=""><div><b>线路签到 · 缴纳车票</b><span>获得代币与线路经验。加入线路后开放（账号 Lv10）。</span></div></label></li>
           <li><label><input type="checkbox" data-k="team"><img class="px" src="../assets/img/line-art/line_emblem_tide.png" alt=""><div><b>线路小队任务 2 次</b><span>每天从 5 个中选 2 个招募乘务员或［独自执行］。战力总和达到任务战力即成功，失败会返还次数。协助其他乘务员的任务可获得代币。</span></div></label></li>
           <li><label><input type="checkbox" data-k="matrix"><img class="px" src="../assets/img/ui-icons/icon_chips.png" alt=""><div><b>矩阵攻击 3 次</b><span>账号 Lv70 起。每次 30 秒，击败首领后可用剩余时间继续挑战下一阶段。</span></div></label></li>
-          <li><label><input type="checkbox" data-k="train"><img class="px" src="../assets/img/line-art/train_1.png" alt=""><div><b>攻击镇压列车 3 次</b><span>线路乘务员合力累积伤害让它停下。停下一列后，下一列会立刻驶来（最多 10 号）。</span></div></label></li>
+          <li><label><input type="checkbox" data-k="train"><img class="px" src="../assets/img/line-art/train_1.png" alt=""><div><b>攻击镇压列车 3 次</b><span>线路乘务员合力累积伤害让它停下。停下一列后，下一列会立刻驶来（最多 30 号）。</span></div></label></li>
         </ul>
         <div class="daily-ctl"><span id="daily-left" data-done="今天的任务全部完成了。" data-progress="今天 {total} 项中已完成 {n} 项"></span><button type="button" id="daily-reset">全部清除</button></div>
         <h3 style="margin-top:32px">每周一上午 9 点</h3>
         <ul>
-          <li>PVP 每周排名确定，联赛随之变动（前 10% 晋级，后 10% 降级）。请在 PVP 画面上方的「上周排名奖励」中点击［领取奖励］。只有至少对战过一次的跑者才会进入排名。</li>
+          <li>PVP 每周排名确定，联赛随之变动（前 10% 晋级，后 10% 降级）。请在 PVP 画面上方的「上周排名奖励」中点击［领取奖励］。当周登录即使不对战也会以 0 分进入排名，排名奖励需至少对战 1 次才能领取。</li>
           <li>矩阵攻击每周排名确定。请在矩阵画面领取排名奖励。</li>
-          <li>镇压列车从 1 号重新开始。从 1 号断电到 10 号终点站，阶段越高体力越多、奖励也越丰厚。奖励按你对该列车造成的伤害（贡献度）分配。</li>
+          <li>镇压列车从 1 号重新开始。从 1 号断电到 30 号回声主宰，阶段越高体力越多、奖励也越丰厚。奖励按你对该列车造成的伤害（贡献度）分配。</li>
         </ul>
       </section>
 
@@ -248,7 +248,7 @@
           <div><dt>扩展</dt><dd>汇集 0号站台商人与成长菜单的页签。</dd></div>
           <div><dt>斗场</dt><dd>地下斗场，进行 PVP 的地方。</dd></div>
           <div><dt>线路</dt><dd>公会。线路长叫司机，副线路长叫列车长。</dd></div>
-          <div><dt>镇压列车</dt><dd>每周从 1 号到 10 号依次驶来的线路首领。</dd></div>
+          <div><dt>镇压列车</dt><dd>每周从 1 号到 30 号依次驶来的线路首领。</dd></div>
           <div><dt>保底</dt><dd>在规定次数内未出现好等级时必定给予的机制。</dd></div>
           <div><dt>图纸碎片</dt><dd>出售装备时累积的材料。用于解锁外观与涂装。</dd></div>
           <div><dt>共鸣</dt><dd>5 个装备格全部达到同一等级或以上时获得的加成。</dd></div>
@@ -258,6 +258,7 @@
           <div><dt>恢复码</dt><dd>16 位代码。不绑定账号也能在新设备上读取进度的钥匙。</dd></div>
           <div><dt>超越</dt><dd>军火商 Lv50 开放的强化。为装备栏升星，强化该栏的起源装备。</dd></div>
           <div><dt>小队任务</dt><dd>线路乘务员合并战力执行的任务。每天 2 次（失败不计），也可以独自执行。</dd></div>
+          <div><dt>军衔</dt><dd>凭 PVP 积分晋升的 7 种军衔（新秀 · 跑者 · 操作员 · 王牌 · 精英 · 传奇 · 霸主）。每种军衔分为 1~5 阶。</dd></div>
           <div><dt>联赛</dt><dd>斗场的 6 级每周排名，从街头小子一路升到架构师。</dd></div>
           <div><dt>基因变异 · 极限突破</dt><dd>宠物饲养员 · 义体医生达到最高等级后，用 50,000 名声提升 ★ 的强化。现有的宠物 · 植入体会消失。</dd></div>
           <div><dt>神经负荷</dt><dd>植入体等级总和的上限。可通过技能树的植入体分支提升。</dd></div>

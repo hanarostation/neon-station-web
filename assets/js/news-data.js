@@ -28,10 +28,204 @@ window.NS_SITE = {
 
 window.NS_NEWS = [
   {
+    id: '2026-12-17-v1-2-4',
+    date: '2026-12-17',
+    type: 'update',
+    status: 'pending',
+    version: '1.2.4',
+    platforms: ['Android', 'iOS'],
+    ko: {
+      title: '1.2.4 업데이트 안내 — 새 화면 디자인, 진압열차 30호, PVP 자동 참여 · 계급 35단계',
+      summary: '화면 디자인을 새로 꾸미고 진압열차가 30호까지 늘었습니다. PVP는 그 주에 접속만 해도 리그에 참여하고, 계급은 계급마다 1~5단계로 나뉩니다.',
+      sections: [
+        {
+          title: '새로운 것',
+          items: [
+            '새 화면 디자인: 금속 틀 · 구역 명판 · 버튼 · 칩 · 게이지 · 아이콘 탭바 · 메뉴 배경을 바꿨습니다. 순위 시상대와 무기상 제련 연출도 새로 그렸습니다.',
+            '진압열차 30호: 11~30호가 추가되었습니다(마지막은 30호 「에코 프라임」). 높은 호일수록 열차가 강해지고 보상 · 칭호도 커집니다. 이번 주 이미 10호를 멈춘 라인에는 11호가 내려옵니다.',
+            'PVP 자동 참여: PVP가 열린 계정은 그 주에 접속하면 대전하지 않아도 자기 리그 순위에 0점으로 들어갑니다. 대전 0회면 승격은 없고 위 리그에서는 강등될 수 있으며, 주간 순위 보상은 대전 1회 이상부터 받습니다.',
+            'PVP 계급 35단계: 루키 · 러너 · 오퍼레이터 · 에이스 · 엘리트 · 레전드 · 오버로드 7계급이 각각 1~5단계로 나뉩니다. 예전 오버로드(2,000점)는 오퍼레이터 1단계입니다. 계급 칭호와 힌트 조각도 새 기준을 따릅니다.',
+            '라인 › 승무원에 마지막 접속 시간이 표시됩니다.',
+            '도감 아이콘 150종(메카닉 · 네테루 · 폴리스)을 다시 그렸습니다.',
+          ],
+        },
+        {
+          title: '바뀐 것',
+          items: [
+            '화면에 보이는 전투력에서 회피 · 치명타 확률 · 치명타 피해를 뺐습니다. 실제 전투 · 판정 · 매칭은 그대로입니다.',
+            '「중계 서버 해킹」 칩 보상이 Lv60부터 크롬 · 식량처럼 완만하게 늘어납니다.',
+            '스킬트리 칩 비용이 7층부터 올랐습니다. 초기화하면 실제로 낸 칩을 돌려받습니다. 이미 모은 칩은 그대로 남습니다.',
+            '★ 상점 비용(유전자 변이 · 한계돌파 뒤): 펫 브리더 · 리퍼메딕 최고 레벨 비용(770)부터 천천히 오르고, ★2는 1.5배입니다.',
+            '광고 3배 보상은 이미 받은 1배를 포함한 합계로 표시합니다(받는 양은 같습니다).',
+            '전투 장면이 화면 가로 끝까지 넓어지고, 처치 · 지배 갱단 표시는 장면 아래 글자로 바뀌었습니다. [전투]의 DPS · 분당 코인은 「내 스펙」 표 맨 아래로 옮겼습니다.',
+            '프로필: 계급은 ID 아래, 칭호는 그 아래 줄에 나오고, PVP 전투력은 크게, 임플란트 · 펫은 두 열로 보여 줍니다. [랭킹]에서 내 순위 카드를 누르면 내 프로필이 열립니다.',
+            '유전자 변이 · 한계돌파 ★는 노란색으로 아이콘 오른쪽 위에 붙습니다. 능력치 표는 장착 무기에 맞는 공격력을 노랑, 다른 쪽을 회색으로 보여 줍니다.',
+          ],
+        },
+        {
+          title: '고친 것',
+          items: [
+            '장비를 바꾼 직후 PVP가 예전 전투력으로 진행되던 문제. 이제 대전 직전에 전투력을 먼저 올리고, 올리지 못하면 도전권을 쓰지 않고 대전하지 않습니다.',
+            '보스전이 화면에 나오지 않고 넘어가던 문제, 보스가 9 · 19스테이지에 나오는 것처럼 보이던 문제.',
+            '진압열차에서 내 체력이 0이 되어도 끝나지 않던 문제.',
+            '체력 바가 보이지 않던 문제.',
+          ],
+        },
+        {
+          title: '알아둘 것',
+          items: [
+            '진압열차 30호와 PVP 자동 참여는 서버에서 바로 적용됩니다. 계급 35단계 · 화면 전투력 · 칩 조정 · PVP 전투력 수정은 1.2.4 앱부터 적용되니 스토어에서 앱을 업데이트해 주세요.',
+          ],
+        },
+      ],
+    },
+    en: {
+      title: '1.2.4 update — New screen design, Riot Train up to No.30, PVP auto-join · 35 rank stages',
+      summary: 'The screens have a new design and the Riot Train now goes up to No.30. Logging in during the week enters you in your PVP league, and each rank is split into stages 1–5.',
+      sections: [
+        {
+          title: 'New',
+          items: [
+            'New screen design: metal frames, section plates, buttons, chips, gauges, an icon tab bar and menu backgrounds. The ranking podium and the Arms Dealer forging scene are newly drawn too.',
+            'Riot Train up to No.30: trains 11–30 are added (the last is No.30 「Echo Prime」). Higher trains are tougher and give bigger rewards and titles. Lines that already stopped Train 10 this week get Train 11.',
+            'PVP auto-join: accounts with PVP unlocked enter their league ranking at 0 points just by logging in that week, even without fights. With 0 fights you cannot be promoted and may be relegated from higher leagues; weekly ranking rewards need at least one fight.',
+            'PVP ranks in 35 stages: the seven ranks Rookie · Runner · Operator · Ace · Elite · Legend · Overlord are each split into stages 1–5. The old Overlord (2,000 points) is now Operator stage 1. Rank titles and hint pieces follow the new thresholds.',
+            'Lines › Crew now shows each member\'s last login.',
+            '150 Collection icons (Mechanic · Neteru · Polis) have been redrawn.',
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            'Combat power shown on screen no longer counts evasion, crit chance and crit damage. Actual combat, results and matchmaking are unchanged.',
+            '「Relay Server Hack」 Chip rewards now grow more gradually from Lv60, like Chrome and Food.',
+            'Skill Tree Chip costs are higher from tier 7. Resetting refunds the Chips you actually paid. Chips you already have stay as they are.',
+            '★ shop costs (after Gene Mutation · Limit Break): they start from the max-level Pet Breeder · Ripper Medic cost (770) and rise slowly; ★2 costs 1.5×.',
+            'Ad ×3 rewards now show the total including the ×1 you already got (the amount you receive is the same).',
+            'Battle scenes now span the full screen width, and kills and the ruling gang show as text under the scene. DPS and coins per minute on [Battle] moved to the bottom of the 「My stats」 table.',
+            'Profiles: your rank sits under the ID with your title on the line below, PVP combat power is shown large, and implants and pets appear in two columns. Tap your own ranking card in [Ranking] to open your profile.',
+            'Gene Mutation · Limit Break ★ marks are yellow, at the top right of the icon. The stats table shows the attack that matches your equipped weapon in yellow and the other in gray.',
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            'PVP fights used your old combat power right after you changed gear. Your combat power is now uploaded right before the fight; if that fails, the fight does not start and no ticket is used.',
+            'Boss fights sometimes passed without showing on screen, and bosses could look like they appeared at stages 9 and 19.',
+            'Riot Train fights did not end when your HP reached 0.',
+            'HP bars were not visible.',
+          ],
+        },
+        {
+          title: 'Good to know',
+          items: [
+            'Riot Train No.30 and PVP auto-join apply on the server right away. The 35 rank stages, on-screen combat power, Chip changes and the PVP combat power fix need app 1.2.4. Please update the app from the store.',
+          ],
+        },
+      ],
+    },
+    ja: {
+      title: '1.2.4 アップデートのお知らせ — 新しい画面デザイン、鎮圧列車30号、PVP自動参加・階級35段階',
+      summary: '画面デザインを一新し、鎮圧列車が30号まで増えました。PVPはその週にログインするだけでリーグに参加し、階級は階級ごとに1〜5段階に分かれます。',
+      sections: [
+        {
+          title: '新しい内容',
+          items: [
+            '新しい画面デザイン：金属フレーム・区域の銘板・ボタン・チップ・ゲージ・アイコンのタブバー・メニュー背景を変えました。ランキング表彰台と武器商の精錬演出も新しく描きました。',
+            '鎮圧列車30号：11〜30号が追加されました（最後は30号「エコープライム」）。号が高いほど列車が強くなり、報酬・称号も大きくなります。今週すでに10号を止めたラインには11号が下りてきます。',
+            'PVP自動参加：PVPが開いたアカウントは、その週にログインすれば対戦しなくても自分のリーグの順位に0点で入ります。対戦0回だと昇格はなく、上のリーグでは降格することがあり、週間順位報酬は1回以上の対戦から受け取れます。',
+            'PVP階級35段階：ルーキー・ランナー・オペレーター・エース・エリート・レジェンド・オーバーロードの7階級が、それぞれ1〜5段階に分かれます。以前のオーバーロード（2,000点）はオペレーター1段階です。階級の称号とヒントの欠片も新しい基準に従います。',
+            'ライン › 乗務員に最終ログイン時刻が表示されます。',
+            '図鑑のアイコン150種（メカニック・ネテル・ポリス）を描き直しました。',
+          ],
+        },
+        {
+          title: '変更点',
+          items: [
+            '画面に表示される戦闘力から回避・クリティカル率・クリティカルダメージを除きました。実際の戦闘・判定・マッチングはそのままです。',
+            '「中継サーバーハッキング」のチップ報酬が、Lv60からクローム・食料と同じようにゆるやかに増えます。',
+            'スキルツリーのチップ費用が7層から上がりました。初期化すると実際に支払ったチップが戻ります。すでに集めたチップはそのまま残ります。',
+            '★ショップの費用（遺伝子変異・限界突破の後）：ペットブリーダー・リッパーメディックの最大レベルの費用（770）からゆるやかに上がり、★2は1.5倍です。',
+            '広告3倍報酬は、すでに受け取った1倍を含む合計で表示します（受け取る量は同じです）。',
+            '戦闘シーンが画面の横幅いっぱいに広がり、撃破数・支配ギャングの表示はシーン下の文字に変わりました。［バトル］のDPS・1分あたりのコインは「自分のステータス」表のいちばん下に移しました。',
+            'プロフィール：階級はIDの下、称号はその下の行に表示され、PVP戦闘力は大きく、インプラント・ペットは2列で表示します。［ランキング］で自分の順位カードをタップすると自分のプロフィールが開きます。',
+            '遺伝子変異・限界突破の★は黄色で、アイコンの右上に付きます。能力値表では装備中の武器に合う攻撃力を黄色、もう一方を灰色で表示します。',
+          ],
+        },
+        {
+          title: '修正',
+          items: [
+            '装備を変えた直後のPVPが以前の戦闘力で行われていた問題。対戦の直前に戦闘力を先にアップロードし、できなかった場合は挑戦券を使わず対戦しません。',
+            'ボス戦が画面に表示されずに進んでいた問題、ボスが9・19ステージに出るように見えていた問題。',
+            '鎮圧列車で自分の体力が0になっても終わらなかった問題。',
+            '体力バーが見えなかった問題。',
+          ],
+        },
+        {
+          title: 'ご案内',
+          items: [
+            '鎮圧列車30号とPVP自動参加はサーバーですぐに適用されます。階級35段階・画面の戦闘力・チップの調整・PVP戦闘力の修正は1.2.4アプリから適用されるので、ストアからアプリを更新してください。',
+          ],
+        },
+      ],
+    },
+    zh: {
+      title: '1.2.4 更新公告 — 全新画面设计、镇压列车 30 号、PVP 自动参加 · 军衔 35 阶',
+      summary: '画面设计焕然一新，镇压列车增加到 30 号。当周登录即可参加 PVP 联赛，军衔每种分为 1~5 阶。',
+      sections: [
+        {
+          title: '新增',
+          items: [
+            '全新画面设计：更换了金属边框、区域铭牌、按钮、标签、进度条、图标标签栏和菜单背景。排行领奖台和军火商精炼演出也重新绘制。',
+            '镇压列车 30 号：新增 11~30 号（最后是 30 号「回声主宰」）。号数越高列车越强，奖励和称号也越丰厚。本周已停下 10 号的线路会迎来 11 号。',
+            'PVP 自动参加：已解锁 PVP 的账号当周登录即使不对战，也会以 0 分进入自己的联赛排名。对战 0 次无法晋级，在高级联赛可能降级，每周排名奖励需至少对战 1 次。',
+            'PVP 军衔 35 阶：新秀 · 跑者 · 操作员 · 王牌 · 精英 · 传奇 · 霸主 7 种军衔各分为 1~5 阶。以前的霸主（2,000 分）现在是操作员 1 阶。军衔称号和提示碎片也按新标准计算。',
+            '线路 › 乘务员会显示最后上线时间。',
+            '重新绘制了 150 个图鉴图标（机甲 · 众神 · 城邦）。',
+          ],
+        },
+        {
+          title: '变更',
+          items: [
+            '画面上显示的战力不再计入闪避、暴击率和暴击伤害。实际战斗、判定和匹配不变。',
+            '「中继服务器入侵」的芯片奖励从 Lv60 起像铬 · 食粮一样平缓增长。',
+            '技能树芯片费用从第 7 层起提高。重置时返还实际支付的芯片。已有的芯片保持不变。',
+            '★ 商店费用（基因变异 · 极限突破之后）：从宠物饲养员 · 义体医生满级费用（770）起缓慢上涨，★2 为 1.5 倍。',
+            '广告 3 倍奖励改为显示包含已领取 1 倍在内的总额（实际领取量不变）。',
+            '战斗场景扩展到画面全宽，击杀数和统治帮派改为场景下方的文字。［战斗］的 DPS 和每分钟金币移到「我的属性」表最下方。',
+            '资料：军衔显示在 ID 下方，称号在下一行，PVP 战力放大显示，植入体和宠物分两列显示。在［排名］中点击自己的排名卡片可打开自己的资料。',
+            '基因变异 · 极限突破的 ★ 改为黄色，显示在图标右上角。属性表中与所装备武器对应的攻击力显示为黄色，另一种显示为灰色。',
+          ],
+        },
+        {
+          title: '修复',
+          items: [
+            '更换装备后 PVP 仍按旧战力进行的问题。现在对战前会先上传战力，上传失败时不会开始对战，也不消耗挑战券。',
+            '首领战没有在画面上显示就结束的问题，以及首领看起来出现在第 9 · 19 关的问题。',
+            '镇压列车中自己体力归零后战斗仍不结束的问题。',
+            '血条不显示的问题。',
+          ],
+        },
+        {
+          title: '注意事项',
+          items: [
+            '镇压列车 30 号和 PVP 自动参加会在服务器立即生效。军衔 35 阶、画面战力、芯片调整和 PVP 战力修复从 1.2.4 版应用开始适用，请在商店更新应用。',
+          ],
+        },
+      ],
+    },
+    links: [
+      { href: 'https://play.google.com/store/apps/details?id=com.datastation.neonstation', label: { ko: 'Google Play에서 받기', en: 'Get it on Google Play', ja: 'Google Playで入手', zh: '在 Google Play 下载' } },
+      { href: 'https://apps.apple.com/kr/app/neon-station/id6838200756', label: { ko: 'App Store에서 받기', en: 'Get it on the App Store', ja: 'App Storeで入手', zh: '在 App Store 下载' } },
+      { href: 'guide.html', label: { ko: '시작 가이드', en: 'Starter guide', ja: 'スタートガイド', zh: '入门指南' } },
+      { href: 'news.html#2026-12-11-v1-2-3', label: { ko: '1.2.3 업데이트 안내', en: '1.2.3 update', ja: '1.2.3 アップデート', zh: '1.2.3 更新公告' } },
+    ],
+  },
+  {
     id: '2026-12-11-v1-2-3',
     date: '2026-12-11',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.2.3',
     platforms: ['Android', 'iOS'],
     ko: {
@@ -217,7 +411,7 @@ window.NS_NEWS = [
     id: '2026-12-09-v1-2-2',
     date: '2026-12-09',
     type: 'update',
-    status: 'pending',
+    status: 'live',
     version: '1.2.2',
     platforms: ['Android', 'iOS'],
     ko: {
